@@ -23,7 +23,7 @@ class Check(unittest.TestCase):
         self.assertEqual(anime.check_prompt(GOOD, 4)[:2], ([], []))
 
     def test_examples_are_ready(self):
-        for name, seconds in (("the-tell", 45), ("dead-center", 45), ("last-bus", 15)):
+        for name, seconds in (("the-tell", 45), ("dead-center", 45), ("last-bus", 15), ("hand", 15)):
             text = (ROOT / "examples" / name / "prompt.txt").read_text(encoding="utf-8")
             self.assertEqual(self.errors(text, seconds), [], name)
 

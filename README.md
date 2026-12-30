@@ -2,24 +2,18 @@
   <img src="assets/banner.webp" width="100%" alt="anime-anything: three manga panels from two films, then two boxing gloves collide across the full width">
 </p>
 
-<h3 align="center">A skill for Claude and Codex that directs an anime from your photos.</h3>
+<h3 align="center">A skill for Claude and Codex that directs an anime from an idea and your photos.</h3>
 
 <p align="center">
   <a href="#see-it">See it</a> ·
+  <a href="#how-it-works">How it works</a> ·
   <a href="#install">Install</a> ·
   <a href="#use-it">Use it</a> ·
-  <a href="#why-it-works">Why it works</a> ·
+  <a href="#what-we-learned">What we learned</a> ·
   <a href="#what-you-need">What you need</a>
 </p>
 
-Say who, where and what happens. The skill works like a director:
-
-1. **It asks** three to five questions about your story and style, each with a suggestion.
-2. **It shows a storyboard** of the moments that matter, in motion, and takes your notes.
-3. **It makes a reference sheet.** One image of numbered panels that keeps every face the same.
-4. **It writes a timed prompt.** Every shot, to the fraction of a second, for Kling 4.5.
-
-Give it a key and it renders the film too. In a hurry? Say "use your picks" and it decides everything.
+Most AI anime starts with a prompt. This starts with a story. The skill asks what your film is about, designs the moments worth watching, shows you a storyboard, and only then writes the two things Kling 4.5 needs: **a reference sheet** and **a timed prompt**. Give it a key and it renders the film too.
 
 ## See it
 
@@ -61,6 +55,38 @@ No photos and no people this time. A robot, a wet cat and one umbrella.
 
 [The sheet prompt](examples/last-bus/sheet-prompt.txt) · [The 15-second film prompt](examples/last-bus/prompt.txt), ready to render.
 
+## How it works
+
+| | Step | What you see |
+|---|---|---|
+| 1 | **It asks** | Three to five questions about story and style, each with a suggestion |
+| 2 | **It finds the story** | It researches the real sport, game or craft, and compares two different films |
+| 3 | **It designs the moments** | What we expect, what changes, what it costs. Camera and effects come after |
+| 4 | **It shows a storyboard** | The key moments in motion, for you to correct |
+| 5 | **It makes the sheet** | One picture with numbered panels. It keeps every face the same |
+| 6 | **It writes the prompt** | Every shot, timed to the frame. A free check finds gaps before you pay |
+| 7 | **It renders and repairs** | A cheap 480p draft, one fix at a time, then the 1080p finish |
+
+In a hurry? Say "use your picks" and it decides everything.
+
+### A storyboard it made
+
+One message, no photos, no corrections:
+
+> Two sisters play table tennis for the last dumpling. 15 seconds, 90s style. Use your picks.
+
+| Time | What changes | What we see |
+|---|---|---|
+| 0-1.5 | **Two claims** | Two pairs of chopsticks clamp one steaming dumpling. Both let go. The clack becomes the first *tok* of the ball |
+| 1.5-4.25 | **The rule** | The little sister braces her free hand on the table. "Hand," says the big one. Point lost |
+| 4.25-7.25 | **Speed** | One side view, no cut. Serve, return, smash |
+| 7.25-10.5 | **The lob** | The little one dives and scoops the ball very high. It hangs in the orange sky. Her sister looks at the ball, then at the dumpling |
+| 10.5-11.5 | **The bite** | She leans in, mouth open. Her free hand lands on the table |
+| 11.5-13.5 | **The word comes back** | From the floor, eyes level with the table: "Hand." The ball lands on her head |
+| 13.5-15 | **Half each** | They split it. She starts to lean on the table, stops, and takes her half in mid-air |
+
+[The full storyboard](examples/hand/storyboard.md) · [the sheet prompt](examples/hand/sheet-prompt.txt) · [the film prompt](examples/hand/prompt.txt). Not rendered yet.
+
 ## Install
 
 **Claude Code**
@@ -99,19 +125,25 @@ Give me the sheet and the prompt, I will render it myself.
 
 It works for people, pets, creatures, robots and products, from 3 to 45 seconds, wide or vertical. Fourteen style recipes are included, from psychological thriller to food.
 
-## Why it works
+## What we learned
 
-| Problem with AI anime | What the skill does |
+These come from the films above and the drafts behind them. The skill applies them for you.
+
+| Do | Don't |
 |---|---|
-| Faces change between shots | Draws each face large, several times, on one sheet. Every shot points at a panel number |
-| It looks like a slideshow | Every shot has a verb and something that changes until its last frame |
-| Nothing is at stake | Designs the moments before the shots: what we expect, what changes, what it costs |
-| The big shots are cool, the middle is dull | Gives the quietest stretch its own idea, and plans how each shot hands over to the next |
-| It is the first idea anyone would have | Researches the real sport, game or craft, then compares two different films |
-| The logic breaks | Keeps a list of facts: sides, hands, counts, what is broken. The chess is legal, move by move |
-| You pay for broken prompts | A free check finds gaps, overlaps and missing parts before anything is sent |
-| Each try is expensive | Drafts in 480p, then finishes the draft you like in 1080p |
-| The film opens on the sheet | Finds the frame where the sheet leaves and cuts there, or starts from a single opening picture |
+| Write the last image first. Everything leads to it | Start with the prompt |
+| Build on one small habit that changes meaning: a cuff that drops, a breath let out | String cool shots together |
+| Give the dullest stretch its own idea | Spend everything on the ending |
+| Draw each face large, at least twice, and call it by panel number | Pay for video while the sheet is wrong. Its faults end up in the film |
+| Give each person one strong colour | Put your main characters in the picture of the place. You get doubles |
+| Write what a camera can see: "his thumb stops on the edge of the card" | Write "he is nervous" |
+| Give each shot one new thing, and something that changes until its last frame | Describe the same hit in two shots. It happens twice |
+| Slow down the last inch before the hit | Slow down the whole punch |
+| Give a pause a length, a job and an end | Leave a pose hanging. It looks like a slideshow |
+| Check real rules, move by move, and say what stays broken | Let someone react to a thought they cannot hear |
+| Draft in 480p, change one thing, then finish that draft | Change five things at once |
+
+**Kling can open on your sheet.** All five films we checked frame by frame show it for about half a second, whatever the prompt says. The skill finds the frame where it leaves and cuts there, or starts from one opening picture instead.
 
 ## What you need
 
@@ -163,6 +195,6 @@ Ask people before you animate them, and again before you publish. The people in 
 
 ## Contributing
 
-The most useful contribution is a finished example: the sheet, the prompt and what you had to change. New style recipes and fixes for the troubleshooting table are welcome too. Run `python3 -m unittest discover tests` first. It needs no key and costs nothing.
+The most useful contribution is a finished example: the sheet, the prompt and what you had to change. *Last Bus* and the dumpling film above are waiting for someone to render them. New style recipes and fixes for the troubleshooting table are welcome too. Run `python3 -m unittest discover tests` first. It needs no key and costs nothing.
 
 MIT licence.
