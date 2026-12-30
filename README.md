@@ -30,11 +30,11 @@ Give it a key and it renders the film too.
 <table>
   <tr>
     <td width="50%"><img src="examples/the-tell/sheet.jpg" alt="Nine numbered panels: two chess players from several angles and an empty meeting room at night"></td>
-    <td width="50%"><a href="examples/the-tell/film.mp4"><img src="examples/the-tell/preview.webp" alt="Moments from The Tell: an eye, white glasses, a split screen as the rook lands"></a></td>
+    <td width="50%"><a href="https://achammah.github.io/anime-anything/examples/the-tell/film.mp4"><img src="examples/the-tell/preview.webp" alt="Moments from The Tell: an eye, white glasses, a split screen as the rook lands"></a></td>
   </tr>
   <tr>
     <td><b>The sheet.</b> Panels 1-4 are Yann, 5-8 are Hassan, 9 is the room. Panel 8 is the smile the film pays off on.</td>
-    <td><b>The film.</b> 45 cuts in 45 seconds, on a real checkmate.<br><a href="examples/the-tell/film.mp4">Watch with sound</a> · <a href="examples/the-tell/prompt.txt">Read the prompt</a></td>
+    <td><b>The film.</b> 45 cuts in 45 seconds, on a real checkmate.<br><a href="https://achammah.github.io/anime-anything/examples/the-tell/film.mp4">Watch with sound</a> · <a href="examples/the-tell/prompt.txt">Read the prompt</a></td>
   </tr>
 </table>
 
@@ -43,11 +43,11 @@ Give it a key and it renders the film too.
 <table>
   <tr>
     <td width="50%"><img src="examples/dead-center/sheet.jpg" alt="Nine numbered panels: two boxers from several angles and a boxing arena"></td>
-    <td width="50%"><a href="examples/dead-center/film.mp4"><img src="examples/dead-center/preview.webp" alt="Moments from Dead Center: a duck under a glove, a fight on the stairs, two fists colliding"></a></td>
+    <td width="50%"><a href="https://achammah.github.io/anime-anything/examples/dead-center/film.mp4"><img src="examples/dead-center/preview.webp" alt="Moments from Dead Center: a duck under a glove, a fight on the stairs, two fists colliding"></a></td>
   </tr>
   <tr>
     <td><b>The sheet.</b> The small faces are blank. The prompt tells the model to draw them from the large portraits.</td>
-    <td><b>The film.</b> One fight through six places. The first 16.5 seconds are written as one camera move.<br><a href="examples/dead-center/film.mp4">Watch with sound</a> · <a href="examples/dead-center/prompt.txt">Read the prompt</a></td>
+    <td><b>The film.</b> One fight through six places. The first 16.5 seconds are written as one camera move.<br><a href="https://achammah.github.io/anime-anything/examples/dead-center/film.mp4">Watch with sound</a> · <a href="examples/dead-center/prompt.txt">Read the prompt</a></td>
   </tr>
 </table>
 
