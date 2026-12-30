@@ -1,0 +1,9 @@
+interface:
+  display_name: anime-anything
+  short_description: Direct an anime film, from the idea to the reference sheet and Kling prompt
+  default_prompt: Use $anime-anything to ask about my story and style and show me the key moments
+    for feedback. Then make the storyboard, one reference sheet and the timed Kling prompt.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,71 @@
+view,op,item,before,after,why
+0,init,white king,,@h1,Cross on the near right corner
+0,init,white queen,,@d6,Threatens e5
+0,init,white rook,,@c1,Covers the first rank
+0,init,white g pawn,,@g2,Blocks escape
+0,init,white h pawn,,@h2,Blocks escape
+0,init,black king,,@g8,Far rank
+0,init,black queen,,@b3,Offered piece
+0,init,black rook,,@e5,Target of Qd6
+0,init,black g pawn,,@g7,Remains stationary
+0,init,Yann,,@left chair,Green jacket
+0,init,Hassan,,@right chair,Black jacket and round glasses
+0,init,Hassan lenses,,clear,Both eyes visible
+1,see,Yann,@left chair,,Yann studies the board
+1,see,Hassan,@right chair,,Hassan studies Yann
+2,see,white queen,@d6,,One diagonal step away
+2,see,black rook,@e5,,Adjacent target
+4,see,black rook,@e5,,Hand reaches past
+5,change,black queen,@b3,@Hassan fingers,Fingertips lift the queen
+5,empty,@c3,,,Destination clear
+6,change,black queen,@Hassan fingers,@c3,One square over and released
+6,empty,@c2,,,No piece between queen and rook
+6,see,white rook,@c1,,Yann can take the queen
+6,empty,@d4,,,Queen now protects e5
+10,see,white queen,@d6,,Feint stops short of the crown
+10,see,black queen,@c3,,Hand passes over it
+12,see,Hassan lenses,clear,,Pupil moves from the hand to the stare
+16,see,white queen,@d6,,No contact during the feint
+17,see,white rook,@c1,,Stationary during the removal
+17,change,black queen,@c3,@Yann right fingers,Queen raised from c3
+17,empty,@c3,,,Leave the vacated square visible
+18,see,black queen,@Yann right fingers,,Base still above bare wood
+19,change,black queen,@Yann right fingers,@left table,Single heavy knock and release
+19,empty,@Yann right fingers,,,The same empty hand reverses
+20,see,white rook,@c1,,Fingers close before any displacement
+21,change,white rook,@c1,@Yann right fingers,Fingers lift the rook from the first rank
+21,empty,@c2,,,Path to c3 is clear
+21,empty,@c3,,,The former queen square is still vacant
+22,change,white rook,@Yann right fingers,@c3,Short higher clack and release
+22,empty,@c1,,,The defender has left the back rank
+22,empty,@c2,,,No piece left along the path
+23,see,Hassan lenses,clear,,Small reflection before the full flash
+24,change,Hassan lenses,clear,opaque,Chin angle catches window light after capture
+28,empty,@c1,,,Return through the shape of the open square
+28,see,white rook,@c3,,Two ranks from original square
+29,see,white king,@h1,,Corner target
+30,see,white g pawn,@g2,,Above the empty g1
+30,see,white h pawn,@h2,,Above the king
+31,empty,@g1,,,Potential escape will be covered
+31,empty,@f1,,,Open attack line
+31,empty,@e1,,,Final landing still ahead
+33,see,black rook,@e5,,Hand reaches for original target
+35,see,white rook,@c3,,The deflected rook is beyond reach
+36,see,black rook,@e5,,The center strip shows the stationary rook
+37,change,black rook,@e5,@Hassan fingers,One continuous carry begins
+38,empty,@e4,,,Pass without touching
+38,empty,@e3,,,Pass without touching
+38,empty,@e2,,,Pass without touching
+39,see,black rook,@Hassan fingers,,The gap shrinks as the hand descends
+39,empty,@e1,,,Light remains under the held base
+40,change,black rook,@Hassan fingers,@e1,One impact and release
+41,see,black rook,@e1,,Start of open attack line
+41,empty,@f1,,,Open square for mate
+41,empty,@g1,,,Open square covered by the rook
+41,see,white king,@h1,,At the other end beyond f1 and g1
+41,see,white g pawn,@g2,,White still blocks its own exit
+41,see,white h pawn,@h2,,White still blocks its own exit
+44,change,Hassan lenses,opaque,clear,At eye level the reflection clears
+45,see,black queen,@left table,,Captured queen remains off the board
+45,see,Yann,@left chair,,Same seat as view 01
+45,see,Hassan,@right chair,,Same seat as view 01

@@ -1,0 +1,28 @@
+view,op,item,before,after,why
+0,init,stair,,missing middle,Opening damage is concealed
+0,init,mouse,,@paper over gap,Rear feet rest on intact margins
+0,init,pen,,@right hand,Lin is drawing a roof
+0,init,scrap,,attached to rim,One red step remains on a flap
+0,init,left arm,,free,Lin is holding the pen in her other hand
+0,init,Lin,,unaware,Focused on the roof
+1,see,pen,@right hand,,Nib stops
+1,change,Lin,unaware,listening,Second scratch
+2,see,mouse,@paper over gap,,Chewing stops
+3,change,pen,@right hand,@mat beyond roof,Lin sets it down
+3,change,left arm,free,cuff beside paper,Lin offers her sleeve
+3,change,Lin,listening,delighted,Smiles at the mouse
+4,see,scrap,attached to rim,,Curl straightens
+5,change,scrap,attached to rim,@mouse teeth,Mouse pulls one tread free
+5,change,stair,missing middle,missing middle and last tread,Tug removes one additional step
+6,change,mouse,@paper over gap,@beside cuff,Shuffles along edge
+6,see,stair,missing middle and last tread,,Exposed teal grid
+6,see,left arm,cuff beside paper,,Visible next to mouse
+7,change,Lin,delighted,understands,Smile collapses after her eyes follow stairs
+8,see,mouse,@beside cuff,,Lin addresses it
+8,see,scrap,@mouse teeth,,Still in place
+9,change,scrap,@mouse teeth,@paper by cuff,Released by mouse
+9,change,mouse,@beside cuff,@wool cuff,Hooks front paws
+10,change,mouse,@wool cuff,@elbow,Pause at elbow
+10,change,mouse,@elbow,@left shoulder,Climbs upper sleeve
+11,see,mouse,@left shoulder,,Lin meets its eyes
+12,see,mouse,@left shoulder,,Returns the nod

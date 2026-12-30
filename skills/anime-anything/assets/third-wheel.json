@@ -1,0 +1,13 @@
+{
+  "title": "The Fourth Rider",
+  "direction": "We follow the woman in red until she gives up the lead. Only then do we discover which rider we needed to watch.",
+  "pulse": "One black brushstroke on pale wood. Teach three sounds, pull the picture apart, then let the audience finish the count.",
+  "moments": [
+    {"name":"Who matters?","views":[1,2],"key":2,"image":"One red helmet heads four riders. Four wheels cross. Only the first three get a knock.","join":"The high ring lands on three. Follow the silent fourth wheel.","evidence":"without an accent"},
+    {"name":"Keep it together","views":[3,5],"key":4,"image":"The sheltering disk shrinks between the last rider’s arms. Her extra effort closes the gap.","join":"A roof truss sweeps us into the last lap. The captain’s breath doubles.","evidence":"disk grows back"},
+    {"name":"Let her go","views":[6,8],"key":7,"image":"Overhead, the red tip peels high off the black stroke. We follow her just long enough to nearly lose the other three.","join":"Her glance sends us back down the bank after the last black helmet.","evidence":"almost escape"},
+    {"name":"The new third","views":[9,11],"key":10,"image":"The view slips sideways until three helmets separate. The strip of bare wood opens again, this time in front of the rider whose wheel counts.","join":"A highlight up her fork takes us to the stripe before anyone reaches it.","evidence":"streak of bare wood"},
+    {"name":"The space after two","views":[12,13],"key":12,"image":"Two wheels cross. The lens stays behind. The frame empties down to a stripe and a shadow before the third tire cuts through.","join":"Only at the third crossing does the high ring return. Carry it to the captain.","evidence":"stationary wood"},
+    {"name":"Her place","views":[14,15],"key":14,"image":"Red crosses fourth, breathing out. For once she can let the others go.","join":"End high. Three black helmets ahead, the red band following the curve she gave them.","evidence":"fourth crossing"}
+  ]
+}

@@ -1,0 +1,29 @@
+OPEN INSIDE {{the visible first image, subjects, depth, immediate action and first-frame instruction for the actual input mode}}.
+
+{{TITLE}}
+{{Medium}}. {{Aspect}}. {{Planning frame rate}}. {{Length}} seconds. {{Conflict or question in one sentence}}. {{Recurring cue and how it changes}}. {{Visible outcome}}.
+
+{{Which views share a take, how attention shifts and what sets the opening pulse}}. {{Route through space or stages of change}}.
+
+【VISUAL DIRECTION】
+{{Specific line, material, shading, focus and movement qualities. Identify where timing stretches, what keeps moving, when speed returns and what must remain clear.}}
+
+【REFERENCE & WORLD】
+{{Verified image slot and actual panel ownership, or names and descriptions for text-only work. Two or three distinguishing markers per principal and one defined behavior.}}
+{{Opening space, relative positions, route, shared landmarks, exact counts, ownership, required empty space, initial object states and applicable physical rules.}}
+{{For mental or symbolic shots only, identify the entry cue and which physical instant returns.}}
+
+【LIGHT & COLOR】
+{{Map light changes to visible causes and view ranges. Protect identity colors.}}
+
+【TIMED VIEWS — {{LENGTH}} SECONDS】
+01 (0.00–{{end}} | {{framing, camera path and discovery}}) {{Subject begins in a readable pose or state. Show the cue, what moves first, the pace and the new state. End with a specific motion, edge, sound or look that leads to the next image.}}
+
+02 ({{previous end}}–{{end}} | {{camera relationship to that fact}}) {{Pick up the cue in a specific place, already farther through the action. Show what changes pace, yields or redirects attention.}}
+
+{{Translate the approved key images into their owning timed views. Carry the revealed change into the next action. Use exact entry shapes, shifts of scale, performance and time borrowed from surrounding movement. Compile the full timed storyboard here. One clear visual priority per view. Carry the rhythm into the middle and final movement. Show any decisive contact once and prove its result. Remove this instruction and all unused fields.}}
+
+{{N}} ({{previous end}}–{{length}} | {{final composition}}) {{Show the decisive change in acting or form. Give any hold an end cue and show what remains.}}
+
+【SOUND】
+{{Audible details timed to the physical events. Identify speaker, listener and physical source for each exchange. State how we recognize a thought, voice over a cut or remote source. Define music, lettering and the last sound.}}

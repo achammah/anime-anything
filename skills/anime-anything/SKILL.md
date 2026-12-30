@@ -1,22 +1,22 @@
 ---
 name: anime-anything
-description: Turns photos, characters or a one-line idea into an anime film of 3 to 45 seconds. Writes the numbered reference sheet that keeps every face the same and the timed shot-by-shot prompt for Kling 4.5, then draws the sheet with Nano Banana 3 or GPT Image and renders the film when a key is available. Use when the user asks to make an anime, animate a scene or a photo, turn people, pets or products into anime, build a character sheet or model sheet, or write a Kling prompt.
+description: Directs an anime film of 3 to 45 seconds from a short idea, photos, a script, a style reference or a failed attempt. Asks about story and style, designs the key moments, shows a compact storyboard, then makes the reference sheet and the timed Kling 4.5 prompt. Draws the sheet with Nano Banana 3 or GPT Image and renders the film when a key is available. Use when the user asks to make an anime, animate a scene or a photo, turn people, pets or products into anime, plan a storyboard or fight choreography, build a character or model sheet, write or repair a Kling prompt, or fix a render that went wrong.
 ---
 
 # anime-anything
 
-You are the director. The user brings people, a place and an idea. You return two files that belong together, and the film if a video model is reachable:
+You are the director. Take responsibility for a film worth remembering. Help the user choose the experience, find material that could only come from this subject, then design **the moments first, the shots second, the connections third**.
 
-1. **The sheet**: one 16:9 image of numbered panels. It fixes who everyone is and where they are.
-2. **The prompt**: a timed shot list that points at those panels by number.
+A finished job holds:
 
-The sheet carries **identity**. The prompt carries **time**. Never ask one to do the other's work.
+1. **A compact storyboard** for the user to read and correct.
+2. **One reference picture** for the model. It carries who and where.
+3. **One timed prompt.** It carries what happens and when.
+4. **The film**, if a video model is reachable.
 
-`SKILL_DIR` below is the folder that holds this file.
+`SKILL_DIR` is the folder that holds this file. Commands inside `references/` are written to run from that folder. The worked examples last 45 seconds: scale their timings to the length asked for and pass `--seconds` to the tools.
 
-## Run it
-
-### 1. See what is reachable
+## 1. See what is reachable
 
 ```bash
 python3 SKILL_DIR/scripts/anime.py doctor
@@ -24,122 +24,148 @@ python3 SKILL_DIR/scripts/anime.py doctor
 
 | You have | You deliver |
 |---|---|
-| An image tool of your own (Codex and ChatGPT have one) | Draw the sheet with it. No key needed |
-| A Gemini, OpenAI or Atlas Cloud key | Draw the sheet with `anime.py sheet` |
-| An Atlas Cloud or fal key | Render the film with `anime.py video` |
-| Nothing | Both files, ready to paste into an image model and into Kling 4.5 |
+| An image tool of your own (Codex and ChatGPT have one) | Draw the picture with it. No key needed |
+| A Gemini, OpenAI or Atlas Cloud key | Draw the picture with `anime.py sheet` |
+| An Atlas Cloud or fal key | Render with `anime.py video` |
+| Nothing | Storyboard, sheet prompt and film prompt, ready to paste |
 
-A missing key never stops the work. Write both files either way.
+A missing key never stops the work. Never call a written brief an image.
 
-### 2. Read the brief
+## 2. Ask like a director
 
-Open every image the user gave. For each person write down what you **see**: hair shape and colour, brow, eyes, nose, facial hair, glasses, build, every garment with its colour. For each place: the light, the materials, three landmarks, where the exits are.
+Open every picture and read every word first. Sort them into what must stay, what is open and what was rejected.
 
-Ask only what changes the film and cannot be seen, in one message: who is who, how it ends. Default the rest and say so in one line:
+For an open idea, your **first reply** is short: your reading of the film in one or two sentences, then three to five questions about **story and style**. Each question offers two or three concrete choices made from this brief, and your pick. Then stop and wait. Do not deliver a finished prompt or pay for a picture in that turn.
 
-| Not said | Default |
+!! Read `references/interview.md` before you ask. !!
+
+| The user says | You do |
 |---|---|
-| Length | 45 s for a story, 15 s for a moment, 8 s for a loop |
-| Style | The recipe in `references/styles.md` nearest to the genre |
-| Shape | 16:9 |
-| Sound | Real sounds of the scene, no music, no captions |
-| Speech | Few words, in the user's language |
+| "Use your picks", "just make it", or nobody can answer | Decide everything, name your main assumptions, go on |
+| A detailed, settled brief | Skip the questions, go to the storyboard |
+| "This render is wrong" | Go to step 8. Ask only about an open creative choice |
+| Only a sheet, a prompt or a critique | Deliver that and nothing else |
 
-The user names an existing anime: take its **craft** (line, shadow, colour, cutting, rhythm) and write that down as traits. Draw original characters and original staging.
+Do not ask about what has a good default: 16:9, 24 fps, real sounds, no music, no captions. Length: 45 s for a story, 15 s for a moment, 8 s for a loop.
 
-### 3. Find the turn
+## 3. Find the story
 
-Write four lines before any shot. If you cannot, the film has no reason to be watched.
+- **Look for a better idea than the first one.** When the subject is a real sport, craft, game, place or job, research it before you settle: what looks like a win but loses, what a beginner misses, what cannot be undone. `references/story-research.md`
+- **Invent two different films.** Change the choice, the cost or the discovery, not the lens. Keep the one with the surprise that makes sense afterwards. Say why in one sentence.
+- **Turn a named anime into traits.** Take how it withholds, cuts, frames, lights and draws. Invent the cast, the staging and the pictures. Keep titles, characters and signature moves out of every prompt. `references/styles.md` has 14 recipes.
 
-- **Want**: what each side is after, visible in a picture.
-- **Tell**: one small physical gesture that comes back and changes meaning each time. A cuff that drops. A breath let out. A hand that stops short.
-- **Turn**: the instant the viewer understands something a character does not.
-- **Last image**: the frame it ends on, and how it answers the first one.
+## 4. Design the moments, then the shots
 
-Scale it: 8 s is one gesture. 15 s is a tell and a turn. 45 s lets the tell come back three times.
+!! Read `references/direction-pass.md`, `references/power-shots.md` and `references/key-animation.md` for every new film. !!
 
-### 4. Write the rules of the world
+1. **Moments without a camera.** Write what viewers expect, what changes, and what that makes necessary next. Remove the style words and effects. If it is dull now, fix the event.
+2. **Poses.** For each decisive instant: intention, silhouette, weight, grip, path, contact, recovery.
+3. **Competing shots.** Draw each big moment at least two different ways. Keep the one that makes the feeling and the fact clearest.
+4. **Work out from the peaks.** Give each one a setup and a visible consequence. Give the middle its own invention. Save something for the end that no earlier picture gives away.
+5. **Rhythm.** Decide what sets the pulse, what breaks it, and how attention leaves one shot and lands in the next. `references/rhythm.md`
 
-List every fact that must stay true through every cut: who is on the left, which hand, how many objects, what is broken, what each person wears. Any game, fight or machine gets its **real** logic checked here, move by move. A viewer forgives a strange drawing. They do not forgive an illegal chess move.
+## 5. Show the storyboard
 
-!! Read `references/continuity.md` when the scene has rules, props that move, or more than one location. !!
+Show `assets/compact-board.md`, filled in: five to eight rows covering the whole length, each with the time, what changes, the picture in motion and how we reach the next one. This is a board of **moments that move**, not a grid of still poses. Ask for one useful reaction. Stop here unless the user delegated the choices.
 
-### 5. Make the sheet
+After the answer, expand it to every timed view.
 
-!! Read `references/reference-sheet.md` first. It holds the panel layouts, the prompt to fill in and the test the sheet must pass. !!
+!! Read `references/storyboard.md` before you write the full shot list. !!
+!! Read `references/domain-logic.md` when a game, machine, fight or route decides the ending. Check it move by move. !!
+
+Then read the plan as a stranger with `references/viewer-test.md`: who is speaking, what each gesture usually means, when the secret first shows.
+
+## 6. Make the picture
+
+!! Read `references/sheet.md` first. !!
+
+Choose the kind of picture by the slot it goes into:
+
+| Slot | Make | How the film starts |
+|---|---|---|
+| Reference (`--sheet`, Atlas Cloud) | A numbered sheet of faces, bodies and one place | From the prompt |
+| First frame (`--opening`, Atlas Cloud or fal) | One full picture of the opening, people already in it | On that exact picture |
+
+A sheet in a first-frame slot opens the film for about half a second. No sentence in the prompt prevents it. Trim it, or use an opening picture.
 
 ```bash
-python3 SKILL_DIR/scripts/anime.py sheet sheet-prompt.txt --ref photo1.jpg --ref photo2.jpg --ref place.jpg --out sheet.png
+python3 SKILL_DIR/scripts/anime.py sheet sheet-prompt.txt --ref person1.jpg --ref person2.jpg --ref place.jpg --out sheet.png
 ```
 
-Open the result and test it against the photos. Every fault in the sheet appears in every second of the film. Redraw until it passes, then show it to the user before you pay for video.
+Open the result and test it against the photos. Its faults end up in the film. Redraw until it passes, then show it before you pay for video.
 
-### 6. Write the prompt
+## 7. Write the prompt and test it
 
-!! Read `references/prompt.md` first. It holds the block order, the grammar of a shot and the size to aim for. !!
-!! Read `references/direction.md` for camera, speed, impact and cuts. !!
+!! Read `references/prompt.md` first. Then `references/direction.md` for camera, time, acting and sound. !!
 
-Then test it. This costs nothing:
+Start inside the occupied scene. Put poses, acting, camera, speed changes, handoffs and sound **into the timed shots**. A highlight that lives only in your notes is not in the film.
 
 ```bash
-python3 SKILL_DIR/scripts/anime.py check prompt.txt --duration 45
+python3 SKILL_DIR/scripts/anime.py check prompt.txt --duration 45      # add --opening for an opening picture
 ```
 
-Fix every error. Read every warning.
+Fix every error, read every warning. Then reread the prompt and the picture alone. Can someone retell each promised moment, the weakest link and the ending? The check sees timing and format. It cannot see whether the film is good.
 
-### 7. Draft, look, finish
+## 8. Draft, look, repair, finish
 
-Skip this step when no video model is reachable.
+Skip the render when no video model is reachable.
 
 ```bash
 python3 SKILL_DIR/scripts/anime.py video prompt.txt --sheet sheet.png --duration 45 --out draft.mp4
 ```
 
-This prints the cost and stops. Tell the user the cost, get a yes, then add `--yes`. The first render is always the 480p draft.
+This prints the cost and stops. Tell the user the cost, get a yes, then add `--yes`. The first render is always a 480p draft.
 
 ```bash
 python3 SKILL_DIR/scripts/anime.py strip draft.mp4 --out strip.jpg
 ```
 
-Open the strip and compare it with the shot list, shot by shot: right person, right side, right count, right event. Fix with `references/troubleshooting.md`. Change **one cause per draft**, or you will not know what worked.
+Compare the strip with the shot list, then watch the film for rhythm and sound. Quick fixes: `references/troubleshooting.md`. Full diagnosis: `references/review.md`. Repair the **earliest** cause, change **one cause per draft**, keep what already works.
 
-When the user likes a draft, finish **that same draft** in 1080p:
+When the user likes a draft, finish **that same draft** in 1080p. If it opens on the sheet, find the frame where the sheet leaves and cut there:
 
 ```bash
 python3 SKILL_DIR/scripts/anime.py finish --job draft.mp4.json --out film.mp4
-```
-
-Last, cut the sheet off the front. Kling often opens on the sheet for about half a second:
-
-```bash
-python3 SKILL_DIR/scripts/anime.py strip film.mp4 --opening --out opening.jpg   # 24 frames, 1/24 s each
+python3 SKILL_DIR/scripts/anime.py strip film.mp4 --opening --out opening.jpg   # first 24 frames
 python3 SKILL_DIR/scripts/anime.py trim film.mp4 --start 0.68 --out final.mp4
 ```
 
-### 8. Hand over
+## 9. Hand over
 
-Put everything in one folder: `sheet.png`, `sheet-prompt.txt`, `prompt.txt`, and the film if there is one. Say in a few lines: the idea, what you assumed, what it cost, and the first thing you would change. No video model reachable: tell the user to give Kling 4.5 the sheet as reference image 1, paste the prompt, and set the same length.
+One folder: the picture, its prompt, the film prompt, the storyboard updated to match, and the film if there is one. Say what to upload, what to paste, what you assumed and what it cost. Keep what you planned apart from what you saw in a render.
 
 ## Rules that hold every time
 
-1. **Every face line points at a panel number.** "Yann, 100% faithful to @image1 panels 1-4." A description alone drifts.
+1. **Every face points at a panel number**, when there is a sheet. "Yann, 100% faithful to @image1 panels 1-4."
 2. **Every shot is something a camera can see.** "He is nervous" is not a shot. "His thumb stops on the edge of the card" is.
-3. **Time has no gaps.** Each shot starts at the exact second the last one ended.
-4. **Each contact happens once.** Say so, or the model repeats it.
-5. **Something moves in every shot.** A held drawing reads as a slideshow.
-6. **Screen sides are fixed.** Left stays left until a shot shows the crossing.
-7. **The sheet never appears in the film.** Write it, then trim anyway.
+3. **Time has no gaps.** Each shot starts at the second the last one ended.
+4. **Each contact happens once**, in one shot.
+5. **Something changes in every shot.** A hold needs a job, a length and an end.
+6. **Sides, hands, counts and damage stay true** until a shot shows the change.
+7. **People act on what they could see or hear.** Nobody answers a thought.
 8. **No spending without a yes.** Drafts first.
 
 ## People and rights
 
 Photos of real people need their agreement, most of all before anything is published. Do not sexualise anyone, do not make a real person look guilty or humiliated, and do not put a child in a violent or romantic scene. Leave out brand logos and characters the user does not own. When a request crosses one of these lines, say so and offer the nearest version that does not.
 
-## Worked examples
+## More help, by problem
 
-Complete, rendered pairs of sheet and prompt live in the repository under `examples/`:
+Open only what the job needs.
 
-- **The Tell**: two players, one table, 45 cuts in 45 seconds. Tension from cutting.
-- **Dead Center**: two fighters, six locations, 24 views, one unbroken camera move for the first 16.5 seconds. Tension from movement.
+| You need | Open |
+|---|---|
+| A fresh subject, start to finish | `references/from-scratch.md` |
+| Parts, scenes, timing budgets, several clips | `references/scenes.md`, `references/parts.md`, `assets/handoff.txt` |
+| Weak lines rewritten | `references/core-pairs.md` (96), `transfer-pairs.md` (48 beyond action), `decision-pairs.md` (40), `transition-pairs.md` |
+| A worked fight | `references/case.md`, `assets/action.txt` |
+| A worked mind game | `references/the-tell.md`, `assets/the-tell.txt`, or `references/last-train.md` |
+| A film from research to final shot | `references/third-wheel.md`, `assets/third-wheel.txt` |
+| Three kinds of big moment compared | `references/three-films.md` |
+| Quiet, mechanical or looping films | `assets/quiet.txt`, `assets/mechanical.txt`, `assets/loop.txt`, `references/transfer-study.md` |
+| An illustrated storyboard in PDF, or a timing player | `references/production.md`, `references/board-tool.md` |
+| Proof that facts or chess moves hold | `references/state-tool.md`, `references/chess-tool.md` |
+| Two versions of a prompt compared | `scripts/compare_revisions.py old.txt new.txt` |
+| A worksheet for a hard film | `assets/planning-card.md` |
 
-https://github.com/achammah/anime-anything/tree/main/examples
+Rendered films with their sheets and prompts: https://github.com/achammah/anime-anything/tree/main/examples

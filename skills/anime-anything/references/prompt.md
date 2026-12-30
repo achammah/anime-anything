@@ -7,14 +7,16 @@ Kling 4.5 reads up to 52,000 characters. Two rendered examples used 14,300 and 2
 1. **Opening image.** What fills the screen on frame one, in one or two sentences. It starts inside the place, full frame.
 2. **Title, length, frame rate, shape.** `THE TELL / 45 seconds / 24 fps / 16:9`
 3. **The film in a few lines.** Want, tell, turn, ending. State the plan of the cuts: where the camera never cuts, where it speeds up.
-4. **Style and camera.** From `styles.md`, then made specific to this film.
+4. **Style and camera.** From [styles](styles.md), then made specific to this film.
 5. **Cast and panel map.** One paragraph per person: panel numbers, screen side, five fixed features, the outfit, and how they **move**. "He changes his mind with his whole body."
 6. **Place.** Panel number, landmarks, where things stand relative to each other, what lies beyond the exits.
 7. **Rules of the world.** Counts, positions, real logic. Skip if there are none.
 8. **Light and colour through time.** One line per stretch: `01-09 tobacco gold. 10-13 cold dawn.`
 9. **Sound.** What is heard, what is not, who speaks and how the voice feels.
 10. **Timed shots.** Most of the prompt.
-11. **Negative.** Short. Only faults this film is likely to have.
+11. **Negative.** Short. Only faults this film is likely to have. Check that it does not forbid something a shot asks for.
+
+[The master template](../assets/master.txt) holds these blocks ready to fill in.
 
 Name the sheet `@image1` everywhere. The script rewrites it to the spelling the host wants.
 
@@ -29,7 +31,7 @@ queen and lift. Its dark base wipes to the overhead angle.
 - **Number, start, end.** Start equals the end of the shot before. The last end equals the length.
 - **After the bar**: the camera, or a two-word name for the beat.
 - **First sentence**: where the lens is.
-- **Middle**: one action, by one named person, with one named hand.
+- **Middle**: one action, by one named person, with one named hand. For a hit or a catch, say where it lands, that it happens once, and where the hand goes next.
 - **Last sentence**: what carries us into the next shot.
 
 One shot holds **one new piece of information**. Two events need two shots, or a camera that travels from one to the other.
@@ -44,7 +46,9 @@ One shot holds **one new piece of information**. Two events need two shots, or a
 
 Vary inside the average. Three quick shots make the slow one land. Give frame-precise times (`31.75-32.125`) only where a cut must hit a sound.
 
-The sheet may eat the first half second. Start the first shot with movement that can lose its beginning.
+A sheet used as the first frame eats about half a second. Start the first shot with movement that can lose its beginning.
+
+**The other format.** Some users prefer time first: `12.0-13.5s (The Slack) Low along the rail. ...` The check reads it too. Use one format per prompt. See [named timed beats](storyboard.md#named-timed-beats).
 
 ## Words that work
 

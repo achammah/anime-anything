@@ -1,0 +1,261 @@
+{
+  "title": "Vertical Access",
+  "subtitle": "A tiny design review  /  Text draft for Kling",
+  "fps": 24,
+  "aspect": "16:9",
+  "opening": "A black pen draws the last inch of roof over two storeys of a house on milky tracing paper. A tiny scratching noise keeps going after the nib lifts.",
+  "direction": "Dry comedy in tactile stop-motion. One table, honey light from the left. Lin, an adult architect with a blunt black bob and round glasses, wears a mustard rib-knit sweater. A single thumb-sized cinnamon mouse has pink ears, a cream belly and immaculate manners. Play both faces very straight.\n\nThe house is drawn in side section on a single sheet taped over a teal cutting mat. One red zigzag stair climbs from lower left to upper right. Its middle is already chewed through, hidden by the seated mouse until it backs away. Keep the same gap once exposed. In side views the mouse starts on the left and Lin leans in from the right.",
+  "sound": "Close, dry sound. Soft studio air under every pause. Only Lin speaks, in quiet conversational English. Let the mouse answer with its feet. No score, captions or titles.",
+  "scenes": [
+    {
+      "title": "The last line",
+      "outcome": "Lin spots a little visitor and offers it her sleeve.",
+      "shots": [
+        {
+          "id": 1,
+          "start": 0,
+          "end": 3.5,
+          "title": "One extra scratch",
+          "take": "A",
+          "mode": "real",
+          "camera": "tight on the roofline",
+          "action": "Follow the nib in Lin’s right hand to the chimney. Stop with it. Hold on the gap under the nib as Lin listens.",
+          "change": "The scratching has a second source.",
+          "carry": "The pen stays in her right hand.",
+          "caption": "The nib stops at the chimney. The scratching carries on.",
+          "cue": "Ink hiss, then a smaller rasp below."
+        },
+        {
+          "id": 2,
+          "start": 3.5,
+          "end": 6,
+          "title": "The culprit",
+          "take": "B",
+          "mode": "real",
+          "camera": "table-level macro",
+          "action": "A round mouse sits on the drawing. Its cheeks work fast. As Lin’s shadow arrives, both paws hide its mouth.",
+          "change": "The visitor masks the damage.",
+          "carry": "The mouse sits over the middle stairs.",
+          "caption": "The mouse stops chewing and covers its mouth with both paws.",
+          "cue": "The rasp cuts out."
+        },
+        {
+          "id": 3,
+          "start": 6,
+          "end": 10.5,
+          "title": "An introduction",
+          "take": "C",
+          "mode": "real",
+          "camera": "medium side view",
+          "action": "Lin sets the pen above the roofline. Smiling, she lowers her chin and rests her left forearm beside the mouse, cuff just within reach. Her left elbow rests at the table edge.",
+          "change": "Lin welcomes the mouse.",
+          "carry": "The left cuff and elbow stay down.",
+          "caption": "Lin parks her pen and settles her left sleeve beside the visitor.",
+          "cue": "Pen taps the mat. Wool brushes paper."
+        },
+        {
+          "id": 4,
+          "start": 10.5,
+          "end": 15,
+          "title": "A little present",
+          "take": "D",
+          "mode": "real",
+          "camera": "low over the cuff",
+          "action": "The mouse uncovers a curled paper tab between its teeth. Lin tilts her head. So does the mouse. The curl straightens under tension.",
+          "change": "The apparent gift is still attached.",
+          "carry": "The tab leads back under its paws.",
+          "caption": "They tilt their heads together. A curl in the mouse’s teeth pulls taut.",
+          "cue": "One fine paper creak."
+        }
+      ]
+    },
+    {
+      "title": "Going up?",
+      "outcome": "The mouse exposes a hole where the stairs should be.",
+      "shots": [
+        {
+          "id": 5,
+          "start": 15,
+          "end": 19,
+          "title": "The last tread",
+          "take": "E",
+          "mode": "real",
+          "camera": "macro from the side",
+          "action": "Keep the teeth and sheet in focus. The mouse braces its feet on solid paper and tugs. The curl twists, revealing one red step, and snaps free. It rocks back, scrap still in its teeth.",
+          "change": "The mouse tears away a step.",
+          "carry": "The loose red step stays in its teeth.",
+          "caption": "A last tug separates one red step from the ragged edge.",
+          "cue": "Tiny rip. Soft thump."
+        },
+        {
+          "id": 6,
+          "start": 19,
+          "end": 22.5,
+          "title": "The missing flight",
+          "take": "F",
+          "mode": "real",
+          "camera": "straight overhead, locked",
+          "action": "The mouse shuffles right towards the cuff. Hold for two seconds on both ends of the red staircase pointing into the same ragged hole. Bare teal grid shows through the white fibres.",
+          "change": "The house has lost its only stair.",
+          "carry": "The hole is clear and the mouse is beside the cuff.",
+          "caption": "The mouse backs away. A hole splits the red stairs, exposing the teal grid below.",
+          "cue": "Paws patter. Leave the gap quiet."
+        },
+        {
+          "id": 7,
+          "start": 22.5,
+          "end": 25.5,
+          "title": "Second thoughts",
+          "take": "G",
+          "mode": "real",
+          "camera": "frontal close-up",
+          "action": "Lin’s eyes trace the steps up, stop, jump the gap and check the mouse’s mouth. Her smile stays for half a second too long. Then it goes.",
+          "change": "Lin identifies the missing step.",
+          "carry": "Her left arm remains planted.",
+          "caption": "Her eyes jump the gap and find the scrap. Her smile lingers, then falls.",
+          "cue": "Lin draws a small breath."
+        },
+        {
+          "id": 8,
+          "start": 25.5,
+          "end": 30,
+          "title": "A technical question",
+          "take": "H",
+          "mode": "real",
+          "camera": "profile two-shot",
+          "action": "Lin keeps her sleeve still. She addresses the mouse with the grave courtesy of a design meeting. Finish the question a beat before the cut.",
+          "change": "The mouse has the floor.",
+          "carry": "The scrap remains in its mouth.",
+          "caption": "Lin asks her new colleague how anyone will reach the upper floor.",
+          "cue": "Lin says “And how do we get upstairs now?”"
+        }
+      ]
+    },
+    {
+      "title": "The demonstration",
+      "outcome": "The mouse takes the stairs Lin has been wearing all along.",
+      "shots": [
+        {
+          "id": 9,
+          "start": 30,
+          "end": 32,
+          "title": "A clear answer",
+          "take": "I",
+          "mode": "real",
+          "camera": "tight on the cuff",
+          "action": "The mouse drops the red scrap on solid paper beside the cuff and plants its front paws on the first rib of wool.",
+          "change": "The paws find a foothold.",
+          "carry": "The scrap stays on the plan.",
+          "caption": "It drops the scrap beside the cuff and takes hold of the knit.",
+          "cue": "Paper tick, then two claw taps."
+        },
+        {
+          "id": 10,
+          "start": 32,
+          "end": 37.5,
+          "title": "The alternative route",
+          "take": "J",
+          "mode": "real",
+          "camera": "side view, track right and up",
+          "action": "Follow the mouse scampering along the horizontal left forearm. It pauses at the elbow like a landing, then scrambles up the steep upper sleeve to Lin’s shoulder. The knit dimples under each foot.",
+          "change": "The sleeve replaces the stair.",
+          "carry": "Lin stays bent over with her arm down.",
+          "caption": "The mouse races along her arm, pauses at the elbow and climbs to the shoulder.",
+          "cue": "Quick taps. A pause. Faster taps."
+        },
+        {
+          "id": 11,
+          "start": 37.5,
+          "end": 41,
+          "title": "Top floor",
+          "take": "K",
+          "mode": "real",
+          "camera": "locked close two-shot",
+          "action": "The mouse sits upright on Lin’s left shoulder. Lin turns just far enough to see it over the rim of her glasses. They give each other a long professional look.",
+          "change": "Lin considers the proposal.",
+          "carry": "Both hold eye contact.",
+          "caption": "From her shoulder, the mouse meets Lin’s gaze over the rim of her glasses.",
+          "cue": "Only the soft studio air."
+        },
+        {
+          "id": 12,
+          "start": 41,
+          "end": 45,
+          "title": "Meeting adjourned",
+          "take": "K",
+          "mode": "real",
+          "camera": "hold the two-shot",
+          "action": "Lin nods once and gives her verdict by 43.50. The mouse solemnly copies the nod. Hold on both serious faces until the hard cut.",
+          "change": "The mouse has won.",
+          "carry": "End with the mouse still on her shoulder.",
+          "caption": "Lin nods. After her verdict, the mouse returns the nod with great care.",
+          "cue": "Lin says “I’ll tell the client.”"
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Who took the stairs?",
+    "lead": "The mouse hides damage that already exists. Its final tug removes only one step.",
+    "cards": [
+      {
+        "ref": "04",
+        "title": "Still attached",
+        "caption": "The white curl tenses. Keep its base under the paws and its red side turned away from Lin."
+      },
+      {
+        "ref": "05",
+        "title": "A step comes loose",
+        "caption": "The curl twists to show one red step as the mouse tugs. Show the fibres part and the mouse recoil in the same frame."
+      },
+      {
+        "ref": "06",
+        "title": "The gap stays put",
+        "caption": "The two runs of red steps once joined. The exposed teal grid and ragged white edge rule out a deliberate opening."
+      },
+      {
+        "ref": "10",
+        "title": "An elbow for a landing",
+        "caption": "The left cuff stays near the paper, the elbow at the table edge. The mouse runs level, pauses, then climbs to the shoulder."
+      }
+    ],
+    "test": "Mute the scene. The red step in the mouse’s mouth should match the broken staircase Lin follows with her eyes. Keep the camera overhead until the broken staircase reads. The climb must start at the same cuff she offered before she knew."
+  },
+  "review": {
+    "source": "plan",
+    "title": "First viewing",
+    "rows": [
+      {
+        "time": "00.00–06.00",
+        "claim": "The second scratch gives the mouse away.",
+        "test": "Does the sound outlast the lifted pen and stop as the paws cover the mouth?"
+      },
+      {
+        "time": "06.00–15.00",
+        "claim": "Lin invites the mouse closer.",
+        "test": "Can we see the left cuff settle by the mouse while the pen stays parked?"
+      },
+      {
+        "time": "15.00–22.50",
+        "claim": "The mouse ate the middle of the stairs.",
+        "test": "Do we see the tug once, followed by two clear seconds on the broken red run and exposed teal grid?"
+      },
+      {
+        "time": "22.50–30.00",
+        "claim": "Lin catches up with us.",
+        "test": "Does her smile survive the discovery for half a second? Leave a beat after the question."
+      },
+      {
+        "time": "30.00–37.50",
+        "claim": "The mouse demonstrates its solution.",
+        "test": "Can we follow every footfall from left cuff to shoulder, including a distinct stop at the elbow?"
+      },
+      {
+        "time": "37.50–45.00",
+        "claim": "The mouse gets the last word.",
+        "test": "Does the second nod land after the last syllable? Allow a short still hold before the cut."
+      }
+    ],
+    "summary": "Watch once at normal speed. The broken stair should get the first laugh and the pause at the elbow the second. Keep Lin perfectly serious. Test the final exchange again with sound."
+  }
+}

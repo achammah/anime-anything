@@ -1,0 +1,374 @@
+{
+  "title": "In the Same Breath",
+  "subtitle": "Two pulses find each other on parallel tracks.",
+  "fps": 24,
+  "aspect": "16:9",
+  "opening": "Two fine ivory tracks run edge to edge across ink blue. A gold disc waits at the upper left and a seafoam disc at the lower right. A thin hoop of matching colour surrounds each disc.",
+  "direction": "A lyrical graphic film in one uncut, locked take. The twelve phases shift attention inside one flat, face-on composition. Animation alone leads the eye. Keep the screen free of words, figures and scenery.\n\nUse a 1600 × 900 field with the origin at top left. The faint tracks stay at y270 and y630. Gold stays above, seafoam below. Disc radius is 29. Each travelling disc draws a short taper of its own colour behind it. The taper fades as the disc slows.\n\nMeasure hoop radii to the outer edge. Each can reach halfway across the 360-unit separation. The rims can touch only when both reach 180 and the discs line up. Let the first pass slip away. On the return, one small ivory point marks the instant of contact and stays with the pair.",
+  "sound": "Pan a soft wood tap with gold and a glass tick with seafoam. Give each expansion a little air. Let the two sounds coincide before the rims meet. Save the long resonance for contact. No speech or score.",
+  "scenes": [
+    {
+      "title": "Out of step",
+      "outcome": "They pass, drift apart and stop with hoops of equal size.",
+      "shots": [
+        {
+          "id": 1,
+          "start": 0,
+          "end": 2.25,
+          "title": "Across the blue",
+          "take": "A",
+          "mode": "real",
+          "camera": "Locked wide, opposite corners",
+          "action": "Hold gold at x140 and seafoam at x1460. Keep both hoops at radius 70. Let a little light gather along the gold rim.",
+          "change": "Gold stirs first.",
+          "carry": "Both centres stay still until the gold rim brightens.",
+          "caption": "Gold brightens across a long diagonal of empty blue.",
+          "cue": "A breath of air on the left.",
+          "frame": "frames/01.png",
+          "kind": "diagram",
+          "diagram_pose": [
+            140,
+            1460,
+            70,
+            70,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 2,
+          "start": 2.25,
+          "end": 6,
+          "title": "Gold leads",
+          "take": "A",
+          "mode": "real",
+          "camera": "Upper left, full field held",
+          "action": "Gold glides right to x350. Its hoop swells to 180. Seafoam barely slips left to x1410, opening to 95.",
+          "change": "The upper rim reaches halfway across the gap.",
+          "carry": "Gold leaves a longer trail as seafoam starts to move.",
+          "caption": "Gold reaches halfway between the tracks. Seafoam has barely moved.",
+          "cue": "Wood taps at full reach.",
+          "frame": "frames/02.png",
+          "kind": "diagram",
+          "diagram_pose": [
+            350,
+            1410,
+            180,
+            95,
+            1,
+            -1
+          ]
+        },
+        {
+          "id": 3,
+          "start": 6,
+          "end": 9.25,
+          "title": "A late reply",
+          "take": "A",
+          "mode": "real",
+          "camera": "Lower right, same wide",
+          "action": "Seafoam gathers speed left to x1150 and opens to 180. Gold continues right to x600 as its hoop draws in to 85.",
+          "change": "Seafoam echoes the shape a beat late.",
+          "carry": "The lower hoop begins to close as the upper opens again.",
+          "caption": "Seafoam opens wide just as gold draws in.",
+          "cue": "Glass answers from the right.",
+          "frame": "frames/03.png",
+          "kind": "diagram",
+          "diagram_pose": [
+            600,
+            1150,
+            85,
+            180,
+            1,
+            -1
+          ]
+        },
+        {
+          "id": 4,
+          "start": 9.25,
+          "end": 11.75,
+          "title": "A beat apart",
+          "take": "A",
+          "mode": "real",
+          "camera": "Centre, both tracks sharp",
+          "action": "Sweep through x800 together. Gold opens to 180 while seafoam folds tight to 54. Leave 126 units of blue between the rims. Keep moving.",
+          "change": "Their centres line up once without contact.",
+          "carry": "Gold passes to the right of seafoam.",
+          "caption": "For an instant the discs line up. A strip of blue stays between the rims.",
+          "cue": "A dry wood tap dies at centre.",
+          "frame": "frames/04.png",
+          "kind": "diagram",
+          "diagram_pose": [
+            800,
+            800,
+            180,
+            54,
+            1,
+            -1
+          ]
+        },
+        {
+          "id": 5,
+          "start": 11.75,
+          "end": 14.5,
+          "title": "After the crossing",
+          "take": "A",
+          "mode": "real",
+          "camera": "Lower left, widening diagonal",
+          "action": "Let seafoam blossom to 180 as it rushes left to x470. Gold races right to x1130, its hoop down to 56.",
+          "change": "The answering swell arrives on the far side.",
+          "carry": "The trails behind the discs point back to the missed crossing.",
+          "caption": "Seafoam reaches full size after the two have passed.",
+          "cue": "One glass tick trails the tap.",
+          "frame": "frames/05.png",
+          "kind": "diagram",
+          "diagram_pose": [
+            1130,
+            470,
+            56,
+            180,
+            1,
+            -1
+          ]
+        },
+        {
+          "id": 6,
+          "start": 14.5,
+          "end": 19.5,
+          "title": "The long rest",
+          "take": "A",
+          "mode": "real",
+          "camera": "Both ends, empty centre",
+          "action": "Ease gold to a stop at x1360 and seafoam at x240. Let the trails disappear. As gold opens and seafoam closes, both settle at radius 110.",
+          "change": "The unequal hoops come to rest at the same size.",
+          "carry": "The discs hold their exchanged ends.",
+          "caption": "The trails fade. At opposite ends, the hoops settle to the same size.",
+          "cue": "The two airy tails fade away.",
+          "frame": "frames/06.png",
+          "kind": "diagram",
+          "diagram_pose": [
+            1360,
+            240,
+            110,
+            110,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "title": "In step",
+      "outcome": "The rims touch and carry one point of light to the right.",
+      "shots": [
+        {
+          "id": 7,
+          "start": 19.5,
+          "end": 23,
+          "title": "One breath",
+          "take": "A",
+          "mode": "real",
+          "camera": "Far ends in balance",
+          "action": "Keep both discs still. Swell both hoops from 110 to 180 at exactly the same rate. Rest together at the crest.",
+          "change": "The two expansions coincide for the first time.",
+          "carry": "Both rims begin to contract on the same beat.",
+          "caption": "Far apart, the two hoops take their first breath together.",
+          "cue": "Wood and glass sound together.",
+          "frame": "frames/07.png",
+          "kind": "diagram",
+          "diagram_pose": [
+            1360,
+            240,
+            180,
+            180,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 8,
+          "start": 23,
+          "end": 26,
+          "title": "The turn",
+          "take": "A",
+          "mode": "real",
+          "camera": "Inward diagonal, full field",
+          "action": "As both hoops shrink to 74, send gold left to x1170 and seafoam right to x430. New trails grow on the outer sides.",
+          "change": "The discs reverse course together.",
+          "carry": "Their speeds match as they approach the centre.",
+          "caption": "Gold turns left and seafoam turns right. Their new trails face the edges.",
+          "cue": "Two soft swishes draw inward.",
+          "frame": "frames/08.png",
+          "kind": "diagram",
+          "diagram_pose": [
+            1170,
+            430,
+            74,
+            74,
+            -1,
+            1
+          ]
+        },
+        {
+          "id": 9,
+          "start": 26,
+          "end": 30,
+          "title": "A sliver of blue",
+          "take": "A",
+          "mode": "real",
+          "camera": "The gap between the rims",
+          "action": "Open both hoops to 180 as gold approaches x880 and seafoam x720. Brake gently with a thin strip of blue still showing between the curves.",
+          "change": "Both hoops are full but their centres are still offset.",
+          "carry": "Hold both radii fixed for the rest of the film.",
+          "caption": "Both rims are at full reach. A sliver of blue separates them.",
+          "cue": "The paired taps fall quiet.",
+          "frame": "frames/09.png",
+          "kind": "diagram",
+          "diagram_pose": [
+            880,
+            720,
+            180,
+            180,
+            -1,
+            1
+          ]
+        },
+        {
+          "id": 10,
+          "start": 30,
+          "end": 34.5,
+          "title": "The meeting point",
+          "take": "A",
+          "mode": "real",
+          "camera": "Dead centre, same scale",
+          "action": "Close the last 80 units each. Stop both at x800 at 32.00s. As the rims kiss at y450, kindle one warm ivory point of radius 16 there. Hold the joined shape.",
+          "change": "One point links the two full hoops.",
+          "carry": "The ivory point remains lit between the two discs.",
+          "caption": "The last blue gap closes. A single speck of ivory lights the contact.",
+          "cue": "One clear ring begins at 32.00s.",
+          "frame": "frames/10.png",
+          "kind": "diagram",
+          "diagram_pose": [
+            800,
+            800,
+            180,
+            180,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 11,
+          "start": 34.5,
+          "end": 39.25,
+          "title": "The echo",
+          "take": "A",
+          "mode": "real",
+          "camera": "From the point to the edges",
+          "action": "Keep the pair still. Send a single fine ivory circle out from the lit point. At radius 360 it just encloses both hoops. Let it expand past every corner.",
+          "change": "A single wave takes in both colours.",
+          "carry": "The wave clears the frame. The bright point stays.",
+          "caption": "One ripple from the point of contact briefly encircles both hoops.",
+          "cue": "The resonance opens out in stereo.",
+          "frame": "frames/11.png",
+          "kind": "diagram",
+          "diagram_pose": [
+            800,
+            800,
+            180,
+            180,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 12,
+          "start": 39.25,
+          "end": 45,
+          "title": "A common course",
+          "take": "A",
+          "mode": "real",
+          "camera": "Right third, open blue behind",
+          "action": "Ease both discs right together. Carry the glowing join exactly halfway between them. Two equal trails stream left. End in motion at x1260 with both hoops intact.",
+          "change": "For the first time the two trails run the same way.",
+          "carry": "Keep both discs, both tracks and the join visible to the last frame.",
+          "caption": "The pair glides right, two parallel wakes behind one joined shape.",
+          "cue": "Let the last resonance dissolve.",
+          "frame": "frames/12.png",
+          "kind": "diagram",
+          "diagram_pose": [
+            1260,
+            1260,
+            180,
+            180,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "When rims touch",
+    "lead": "The tracks are 360 units apart. Each hoop reaches at most 180. The gap closes only with both hoops fully open and both discs at the same x position.",
+    "cards": [
+      {
+        "frame": "frames/04.png",
+        "title": "First crossing",
+        "caption": "Both discs cross x800. Radii 180 and 54 add to 234, leaving 126 units of blue.",
+        "ref": "04"
+      },
+      {
+        "frame": "frames/09.png",
+        "title": "Full reach",
+        "caption": "The horizontal offset is 160. The centres are about 394 units apart, so the two full hoops still miss by about 34.",
+        "ref": "09"
+      },
+      {
+        "frame": "frames/10.png",
+        "title": "One shared point",
+        "caption": "At x800 the centres are 360 apart. Both radii are 180. The rims touch at y450, exactly halfway between the tracks.",
+        "ref": "10"
+      },
+      {
+        "frame": "frames/12.png",
+        "title": "Moving together",
+        "caption": "Each disc travels 460 units right. At x1260 the point still sits on y450. The two trailing strokes now face left.",
+        "ref": "12"
+      }
+    ],
+    "test": "Cover the captions. Can you see what changes between the first crossing and the return, and how the pair stays joined in motion?"
+  },
+  "review": {
+    "title": "First render checks",
+    "source": "plan",
+    "rows": [
+      {
+        "time": "0–9.25s",
+        "claim": "Gold leads and seafoam answers late.",
+        "test": "Watch muted. The upper hoop should already be shrinking as the lower one reaches full size."
+      },
+      {
+        "time": "9.25–19.5s",
+        "claim": "The first crossing passes without contact.",
+        "test": "Pause at the first alignment. Check for clear blue between the rims and no bright point. Follow each colour to its stop."
+      },
+      {
+        "time": "19.5–30s",
+        "claim": "The pair learns one rhythm before the return.",
+        "test": "Look for one shared swell at rest, matched speeds on the way back and a narrow gap at the end of the approach."
+      },
+      {
+        "time": "30–39.25s",
+        "claim": "The contact comes first. The ripple follows.",
+        "test": "Step through 32.00s. Check that the ivory point and ring sound begin at contact. Look for just one outward ripple later."
+      },
+      {
+        "time": "39.25–45s",
+        "claim": "Two discs carry a single join to the right.",
+        "test": "Track the join to the last frame. It must remain midway between the tracks, with both trails on the left."
+      }
+    ],
+    "summary": "These are checks for the first render. The diagrams establish the poses. Watch all 45 seconds for a continuous take and listen for the timing of the reply."
+  }
+}

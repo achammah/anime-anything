@@ -12,12 +12,14 @@
   <a href="#what-you-need">What you need</a>
 </p>
 
-Say who, where and what happens. The skill makes the two files a video model needs:
+Say who, where and what happens. The skill works like a director:
 
-- **A reference sheet.** One image of numbered panels that keeps every face the same through the whole film.
-- **A timed prompt.** Every shot, to the fraction of a second, written for Kling 4.5.
+1. **It asks** three to five questions about your story and style, each with a suggestion.
+2. **It shows a storyboard** of the moments that matter, in motion, and takes your notes.
+3. **It makes a reference sheet.** One image of numbered panels that keeps every face the same.
+4. **It writes a timed prompt.** Every shot, to the fraction of a second, for Kling 4.5.
 
-Give it a key and it renders the film too.
+Give it a key and it renders the film too. In a hurry? Say "use your picks" and it decides everything.
 
 ## See it
 
@@ -103,11 +105,13 @@ It works for people, pets, creatures, robots and products, from 3 to 45 seconds,
 |---|---|
 | Faces change between shots | Draws each face large, several times, on one sheet. Every shot points at a panel number |
 | It looks like a slideshow | Every shot has a verb and something that changes until its last frame |
-| Nothing is at stake | Finds one small gesture that comes back and changes meaning before it writes any shot |
+| Nothing is at stake | Designs the moments before the shots: what we expect, what changes, what it costs |
+| The big shots are cool, the middle is dull | Gives the quietest stretch its own idea, and plans how each shot hands over to the next |
+| It is the first idea anyone would have | Researches the real sport, game or craft, then compares two different films |
 | The logic breaks | Keeps a list of facts: sides, hands, counts, what is broken. The chess is legal, move by move |
 | You pay for broken prompts | A free check finds gaps, overlaps and missing parts before anything is sent |
 | Each try is expensive | Drafts in 480p, then finishes the draft you like in 1080p |
-| The film opens on the sheet | Finds the frame where the sheet leaves and cuts there |
+| The film opens on the sheet | Finds the frame where the sheet leaves and cuts there, or starts from a single opening picture |
 
 ## What you need
 
@@ -121,7 +125,7 @@ Any one of these is enough to start. The skill checks what you have and does the
 | `ATLASCLOUD_API_KEY` | The sheet and the film |
 | `FAL_KEY` | The film, from a single sheet |
 
-You also need Python 3.9. `ffmpeg` is needed to cut the finished film. There is nothing else to install.
+You also need Python 3.9. `ffmpeg` is needed to cut the finished film. Only the PDF storyboard needs one more package, `reportlab`.
 
 **Cost of a 45-second film**, at the list prices of 30 December 2026: a draft is about $3 on fal and $3.90 on Atlas Cloud. The 1080p finish is about $11 on fal and $14.40 on Atlas Cloud. The script prints the price and waits for your yes.
 
@@ -133,21 +137,25 @@ python3 anime.py doctor                              # what is ready
 python3 anime.py check prompt.txt --duration 45      # free
 python3 anime.py sheet sheet-prompt.txt --ref me.jpg --out sheet.png
 python3 anime.py video prompt.txt --sheet sheet.png --duration 45 --out draft.mp4 --yes
+python3 anime.py video prompt.txt --opening first-frame.png --duration 45 --out draft.mp4 --yes   # no sheet
 python3 anime.py finish --job draft.mp4.json --out film.mp4 --yes
 python3 anime.py trim film.mp4 --start 0.68 --out final.mp4
 ```
 
 ## What's inside
 
-| File | What it holds |
+Everything lives in [`skills/anime-anything`](skills/anime-anything). The agent opens only what a film needs.
+
+| Part | What it holds |
 |---|---|
-| [`SKILL.md`](skills/anime-anything/SKILL.md) | The eight steps, from the brief to the finished film |
-| [`reference-sheet.md`](skills/anime-anything/references/reference-sheet.md) | Panel layouts, the sheet prompt and the test it must pass |
-| [`prompt.md`](skills/anime-anything/references/prompt.md) | The order of the film prompt and the grammar of a shot |
-| [`direction.md`](skills/anime-anything/references/direction.md) | Camera, speed, impact, cuts and endings |
-| [`styles.md`](skills/anime-anything/references/styles.md) | Fourteen style recipes, and how to turn a named anime into traits |
-| [`continuity.md`](skills/anime-anything/references/continuity.md) | How to keep facts true through every cut |
-| [`troubleshooting.md`](skills/anime-anything/references/troubleshooting.md) | What you see, why, and what to change |
+| [`SKILL.md`](skills/anime-anything/SKILL.md) | The nine steps, from the first question to the finished film |
+| **Story** | [Interview](skills/anime-anything/references/interview.md) · [story research](skills/anime-anything/references/story-research.md) · [direction pass](skills/anime-anything/references/direction-pass.md) · [the test of a stranger's eye](skills/anime-anything/references/viewer-test.md) |
+| **Moments and shots** | [Power shots](skills/anime-anything/references/power-shots.md) · [key animation](skills/anime-anything/references/key-animation.md) · [storyboard](skills/anime-anything/references/storyboard.md) · [rhythm and transitions](skills/anime-anything/references/rhythm.md) · [camera, time, acting, sound](skills/anime-anything/references/direction.md) |
+| **Picture and prompt** | [Reference sheet](skills/anime-anything/references/sheet.md) · [film prompt](skills/anime-anything/references/prompt.md) · [14 style recipes](skills/anime-anything/references/styles.md) |
+| **Logic and repair** | [Rules and facts](skills/anime-anything/references/domain-logic.md) · [quick fixes](skills/anime-anything/references/troubleshooting.md) · [full review](skills/anime-anything/references/review.md) |
+| **Weak line, strong line** | [96 for action](skills/anime-anything/references/core-pairs.md) · [48 beyond action](skills/anime-anything/references/transfer-pairs.md) · [40 storyboard decisions](skills/anime-anything/references/decision-pairs.md) · [transitions](skills/anime-anything/references/transition-pairs.md) |
+| **Worked films** | [A fight](skills/anime-anything/references/case.md) · [a chess duel](skills/anime-anything/references/the-tell.md) · [a cycling race](skills/anime-anything/references/third-wheel.md) · [a game on a train](skills/anime-anything/references/last-train.md) · [a snail comedy in three clips](skills/anime-anything/references/parts.md) |
+| **Tools** | Prompt check, timing player, illustrated PDF storyboard, fact log, chess board, prompt comparison |
 
 ## People in your pictures
 

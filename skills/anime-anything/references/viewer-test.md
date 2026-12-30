@@ -1,0 +1,42 @@
+# What story did the pictures actually tell?
+
+Run this pass on the proposed moments before preview, the finished pair before delivery and any actual render. Adapt it to the film. A subjective montage can leave motives open. A rescue cannot leave it ambiguous who is still in danger. Deliberate mystery should have a planned payoff.
+
+## First reading
+
+Without the brief, describe what a stranger would think happened. If possible ask someone who has not seen the plan. Start with the pictures at normal pace. Then hear the sound without pictures and finally put them together. For a paper board, temporarily hide commentary and intentions. Mark evidence as observed, scripted or still assumed. Never call a script rehearsal a playback test.
+
+1. **Who is here?** Where are the people, are they in the same moment, which is an image of someone, and who can see or hear whom? A voice over a face often belongs to that face on first viewing. Establish the speaker, listener and shared landmark before a close-up. If a conversation starts offscreen, make the source clear on the first beat. Preserve the established direction across replies.
+2. **What does this gesture usually mean?** Name the strongest ordinary reading of each prop in the pose. A handset beside someone's mouth suggests a call. A lifted cup suggests a drink. A palm near a red button suggests a choice. Do we mean that? For a changed use, show the prior use ending and unmistakably establish the new one. If it is unnecessary, remove the misleading action, its cue, the old object on the sheet and all later callbacks. A negative clause cannot compete with a positive drawing.
+3. **Which fact just changed?** For each decision mark the source, who could perceive it, when it arrived, the first changed movement and the visible consequence. Differentiate a character's belief, a physical result and the viewer's inference. Never rely on a narrator to settle something the image directly contradicts.
+4. **What might feel cheap?** Is the picture a symbol of danger, effort, grief or victory where a specific lived consequence could be stronger? Replace generic badges, progress bars, magic labels, stock flashes and arbitrary camera rushes with evidence from this place and these people. Deliberate graphic abstraction is welcome. Give it a rule, an origin and a consequence. A beautiful interface can be the subject if that is the brief.
+5. **How long until the next meaningful change?** On a simple strip mark the instants a viewer notices, including changes within shots, each audible punctuation and the first time a secret is visible. Compare intervals before and after the peak. Redundant rapid cuts can feel slow. Unreadable proof can make later suspense meaningless. Deliberately hold an image only while some expectation, resistance, emotion, attention or shape develops. Cut or combine a second explanation before shortening the crucial recognition.
+6. **Can the ending still surprise?** Cover the final view. If the last discovery is already drawn earlier, change the early crop or change the final discovery. Check the first frame and symbolic inserts too. After the last decisive word or movement, what survives, how long is it visible and what makes it land? Time it at actual delivery size.
+
+## Communication in one line per exchange
+
+Use a compact cue record. **Time • source and addressee • physical channel • what each person knows • first visible owner • offscreen carry • reply or action.** Include thoughts, text alerts and remote voices only where used. Use distinct cues for a person talking to a friend, thinking privately and hearing a remote announcement. A subtitle names the speech. Its presence does not identify a speaker.
+
+Establish the geography before a rack focus. For a face-to-face request, start with both actors. The speaker turns to the listener before speaking. Let the listener respond to the last word. On a reverse, keep the same eyeline. For a real call, specify the remote person and the one local device, how connection begins, the difference in sound and the event that ends it. If two people in the same room call a third, make that third party identifiable. Preserve deliberate interruptions and sound bridges while making their source unmistakable.
+
+## Showing a technical or invisible process
+
+Assign separate jobs to what is real, what is inferred and what is illustrated. Write down what the actual instrument can display. How did the characters learn the name, diagnosis or score? A reliable incident message, a public result, a character's suspicion and an omniscient graphic mean different things. If the audience needs a previously known fact, a line between people can carry it. Make an exact critical label large and brief. Plan accurate finishing overlays where available if lettering is essential.
+
+For a real display, ask what a user would actually be seeing, then find a change that reads even when tiny labels are covered. For a metaphor, establish the border, trigger, visual correspondences, elapsed time and return point. Limit simultaneous mappings. Demonstrate the outcome again in the physical world. If needed, use a small repeated test of exactly the same thing before and after. Match the scope of any claim to the evidence.
+
+| Weak illustration or staging | Stronger alternative | What to check in every later view |
+|---|---|---|
+| A technician beside a colleague raises a phone to speak, later uses it to check a service | Establish the exchange in the same two-shot. Keep the public view on a dedicated laptop angled toward both. | No unexplained caller, contact screen, call tone or shared face in two places. |
+| A screen says an adversary's name above an exploding shield | A colleague relays an attribution from a prior briefing. A live picture freezes halfway through a lightning flash. Rain continues in the real window. | A prop cannot identify an attacker by magic. Save the impossible force for the illustration. |
+| Repeated green lamps and a victory chime before any customer gets a response | The editor's preview resumes. The public picture remains frozen. Show both once. Withhold the resolving sound until fresh action continues on the public side. | Identify the source of each picture and who can compare them. Do not equate one response with universal success. |
+| The hero says “stop” over a static weapon close-up | The edge falls. The fist closes. The wrist absorbs the load. A thread stays uncut while loose cloth runs across the edge. | The order precedes the change. Film the same gap narrowing again on release without a reset. |
+| An evacuation success badge | From the platform we see an empty mitten jammed in a window. A small bare hand inside pulls it free and finds the parent’s hand. Both faces pass the glass together. | Who is on each side? Does the chosen framing accidentally imply separation or danger? |
+| An auctioneer stares at a bidder who has just lowered a paddle | Hold on the auctioneer's scanning eyes while an unexpected reflected paddle rises behind the apparent winner. | Number, legal timing, source of the bid and who knows before the hammer falls. |
+| A slow, expensive scenic pan followed by a tiny rushed ending | Move through the scene with a changing relationship. Let the last action finish early enough for its consequence to own the final image. | Can a first-time viewer tell what changed after the final line? |
+
+## Repair the actual cause
+
+Find the first cue that makes the wrong interpretation sensible. Compare source image, prompt, staging, sound, render and later cuts. If contradictory directions are in the prompt, fix them before blaming a model. If the renderer introduced a new cue, simplify the triggering positive descriptions and check the rest of the film for the same pattern. If a numbered sheet appears in the first frame, check how the real input was bound. Use an occupied opening still on that route if the field is a starting frame or if the same route keeps displaying the sheet. Keep the multi-panel sheet for design work. Do not promise that wording can suppress input pixels.
+
+For a rendered revision, identify the **best passage to preserve**, the **first misread**, the **weakest uninterrupted stretch**, and the **time available to register the final discovery**. Rehearse the repaired sequence from the last good moment through the next meaningful result. See [review](review.md) for full-clip checks.

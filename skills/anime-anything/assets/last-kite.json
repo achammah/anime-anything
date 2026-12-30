@@ -1,0 +1,351 @@
+{
+  "title": "The Yellow Hare",
+  "subtitle": "A kite launch in late light  /  Wordless animation",
+  "fps": 24,
+  "aspect": "16:9",
+  "opening": "A tiny patch of honey-colored light trembles inside a diamond of shade on the sand. It has two long ears and four legs stretched out in a run to the left.",
+  "direction": "Animate in cut layers of painted tissue. Keep the fibers luminous in sunlight and the silhouettes simple at speed. One empty beach. In the side view a seated kite maker in a rust coat is on the left, a child in a green sweater stands about nine metres to the right. Wind travels left to right. Low sun from the right, 25 degrees above the horizon, throws shadows left. Keep this axis throughout.\n\nThe maker can no longer run. His boots stay planted in the same heel marks throughout. His cane hangs on the back of his chair. He holds a wooden winder in both hands with the line secured at a fixed length. One white line leads to the bridle on the windward face of one indigo diamond kite. The child holds its two side corners at arm’s length, nose up, and peers around a wing at the maker. Keep the child slightly to one side so the sun can shine through the repair. A white ribbon trails from the bottom tip. A broad patch of translucent yellow cloth repairs a hare-shaped hole below the crossbar, clear of the spine. The hare of light on the beach is sunlight through that patch. Face its ears left and keep the silhouette inside the kite’s shadow.\n\nAt first follow the wind to the right. Once the kite lifts, let its shadow carry us all the way back to the maker’s feet.",
+  "sound": "Wordless. Keep the beach quiet enough to tell grass from ribbon from sail. The rush in the last shot belongs to the actual air. No score, titles or captions.",
+  "scenes": [
+    {
+      "title": "Too soon",
+      "outcome": "The breeze dies. The child keeps hold of the kite.",
+      "rhythm": "A quick double flap promises a launch, then a long sag postpones it.",
+      "shots": [
+        {
+          "id": 1,
+          "start": 0,
+          "end": 3.25,
+          "title": "A runner in the sand",
+          "take": "A",
+          "mode": "real",
+          "camera": "straight down, close",
+          "action": "The ears of light wobble in the wind. A tiny row of dark stitch marks runs around the hare. Its paws quiver twice without gaining an inch.",
+          "cue": "Two crisp flaps overhead.",
+          "transition": "Match the dark stitches to real thread in the same part of the frame.",
+          "change": "The animal is made of light.",
+          "carry": "The hare lies within a larger shadow.",
+          "caption": "The bright paws twitch twice in place."
+        },
+        {
+          "id": 2,
+          "start": 3.25,
+          "end": 5,
+          "title": "The repair",
+          "take": "B",
+          "mode": "real",
+          "camera": "through the sail toward the sun",
+          "action": "Pull back from the glowing yellow patch to the indigo sail. The child peers left around one wing, hands still on the frame. The sunlight reaches the patch beside the child’s shoulder.",
+          "cue": "A corner crinkles.",
+          "transition": "Follow that glance out to the whole beach.",
+          "change": "The light comes through a repair.",
+          "carry": "Both corners are held.",
+          "caption": "A small face turns towards the person holding the line."
+        },
+        {
+          "id": 3,
+          "start": 5,
+          "end": 9.25,
+          "title": "Nine metres apart",
+          "take": "C",
+          "mode": "real",
+          "camera": "wide side view just above the sand",
+          "action": "See the maker’s braced boots under the chair, his hands on the winder and the long line dipping slightly to the child. The ribbon streams right. The child leans forward to launch but keeps hold of the frame. The ribbon folds and falls.",
+          "cue": "The flutter dies halfway through a beat.",
+          "transition": "Cut on the falling white tip to the belly of the white line.",
+          "change": "The breeze fails before release.",
+          "carry": "The frame stays in both hands.",
+          "caption": "The child almost launches. The ribbon drops."
+        },
+        {
+          "id": 4,
+          "start": 9.25,
+          "end": 10.375,
+          "title": "The dip",
+          "take": "D",
+          "mode": "real",
+          "camera": "long lens along the line",
+          "action": "The maker lets his elbows straighten toward the child. The middle of the line sinks toward the beach.",
+          "cue": "The line goes quiet.",
+          "transition": "Catch the child’s gaze following the sag down.",
+          "change": "The line loses tension.",
+          "carry": "The winder stays locked.",
+          "caption": "The maker extends his arms and the line dips."
+        },
+        {
+          "id": 5,
+          "start": 10.375,
+          "end": 14.25,
+          "title": "A launch withheld",
+          "take": "E",
+          "mode": "real",
+          "camera": "close beside the child",
+          "action": "The child tightens both grips. Look past the child’s cheek and the wing tip to see the maker turn toward the grass behind his chair.",
+          "cue": "Dry grass whispers off to the left.",
+          "transition": "Cut past the maker to the first bending stalk.",
+          "change": "The child waits. The maker has heard something.",
+          "carry": "No corner has been released.",
+          "caption": "The child looks to the maker. His attention has gone upwind."
+        }
+      ]
+    },
+    {
+      "title": "The next gust",
+      "outcome": "The maker draws the line taut as a new gust fills the sail.",
+      "rhythm": "Shorten the views as one gust approaches, then stay on the loaded sail.",
+      "shots": [
+        {
+          "id": 6,
+          "start": 14.25,
+          "end": 17.5,
+          "title": "An early warning",
+          "take": "F",
+          "mode": "real",
+          "camera": "low among the dune grasses, upwind left",
+          "action": "A few seed heads lean right. A broad band of grass bends behind them and overtakes the foreground. Start tracking with its leading edge.",
+          "cue": "The whisper swells into a brushing rush.",
+          "transition": "Stay with the bending stalks as the chair enters frame.",
+          "change": "A second gust is on its way.",
+          "carry": "The air moves toward the child.",
+          "caption": "A ripple in the grass reaches the maker."
+        },
+        {
+          "id": 7,
+          "start": 17.5,
+          "end": 19.75,
+          "title": "The coat catches",
+          "take": "F",
+          "mode": "real",
+          "camera": "continue right past the chair",
+          "action": "His coat hem bellies to the right. He braces both boots in the sand. The coat falls across the near edge of the lens.",
+          "cue": "One hollow snap of cloth.",
+          "transition": "Use the rust fabric to wipe into a close view along his forearms.",
+          "change": "The maker feels the gust.",
+          "carry": "The chair and boots stay planted.",
+          "caption": "The coat catches the gust. The maker braces."
+        },
+        {
+          "id": 8,
+          "start": 19.75,
+          "end": 21.25,
+          "title": "Take up slack",
+          "take": "G",
+          "mode": "real",
+          "camera": "foreshortened arms, winder near lens",
+          "action": "The maker draws the winder toward his ribs. His elbows fold. The bow in the line flattens from left to right.",
+          "cue": "The wooden grip creaks.",
+          "transition": "Cut along the straightening cord to its knot at the bridle.",
+          "change": "The line begins to carry load.",
+          "carry": "Both hands stay on the locked winder.",
+          "caption": "The slack goes as the maker draws his arms in."
+        },
+        {
+          "id": 9,
+          "start": 21.25,
+          "end": 22.25,
+          "title": "It reaches the child",
+          "take": "H",
+          "mode": "real",
+          "camera": "tight on the bridle, upwind of the kite",
+          "action": "The two bridle legs pull straight. The ribbon lashes out behind the sail. The repaired cloth bows away from us.",
+          "cue": "The opening double flap returns.",
+          "transition": "On the second flap cut wide enough to see both grips.",
+          "change": "The gust has reached the kite.",
+          "carry": "The child is still holding it.",
+          "caption": "The bridle straightens and the patch fills."
+        },
+        {
+          "id": 10,
+          "start": 22.25,
+          "end": 25.75,
+          "title": "Wait for the sound",
+          "take": "I",
+          "mode": "real",
+          "camera": "low oblique beside the line",
+          "action": "The kite strains up against the child’s hands. Keep the camera still while the tissue pulses twice and then holds a full curve. The child looks left along the taut line.",
+          "cue": "A low flutter settles into a steady hum.",
+          "transition": "Let the hum continue over the cut to the maker.",
+          "change": "The gust lasts long enough to launch.",
+          "carry": "Both grips are closed under load.",
+          "caption": "The child keeps hold until the sail stays full."
+        },
+        {
+          "id": 11,
+          "start": 25.75,
+          "end": 26.25,
+          "title": "Now",
+          "take": "J",
+          "mode": "real",
+          "camera": "tight profile facing right",
+          "action": "The maker gives one sharp nod.",
+          "cue": "Keep the hum unbroken.",
+          "transition": "Cut on the dip of his chin to the hands opening.",
+          "change": "The maker signals release.",
+          "carry": "The child can see him.",
+          "caption": "A single nod gives the cue."
+        }
+      ]
+    },
+    {
+      "title": "Somebody runs",
+      "outcome": "The kite climbs. Its bright hare races back across the maker’s boots.",
+      "rhythm": "A single release starts a fast return along the sand and a slow climb into open sky.",
+      "shots": [
+        {
+          "id": 12,
+          "start": 26.25,
+          "end": 28.75,
+          "title": "Both hands empty",
+          "take": "K",
+          "mode": "real",
+          "camera": "side wide, both people and the whole line",
+          "action": "The child opens both hands together. The sail floats clear of the fingertips and arcs a little left against the taut line. Its ribbon follows last. The maker holds steady.",
+          "cue": "The stretched tissue gives one deep pop.",
+          "transition": "Cut as the trailing ribbon clears the child’s shoulder.",
+          "change": "The wind now supports the kite.",
+          "carry": "The line remains anchored to the winder.",
+          "caption": "Show the one release, the climbing sail and two empty hands together."
+        },
+        {
+          "id": 13,
+          "start": 28.75,
+          "end": 30,
+          "title": "Back the other way",
+          "take": "L",
+          "mode": "real",
+          "camera": "high oblique, sun behind and to the right",
+          "action": "The rising kite and its running shadow share the frame. Tilt down quickly as the diamond of shade slips left over the sand. Catch up with the yellow hare.",
+          "cue": "The high flutter recedes.",
+          "transition": "Keep tracking left at the hare’s speed.",
+          "change": "The climbing sail sends the patch of light left.",
+          "carry": "The hare stays inside the diamond.",
+          "caption": "Leave the kite in the sky and take up the chase on the ground."
+        },
+        {
+          "id": 14,
+          "start": 30,
+          "end": 32,
+          "title": "A race on the sand",
+          "take": "L",
+          "mode": "real",
+          "camera": "continue just over the beach",
+          "action": "Keep the bright hare almost still in frame. Ridges of sand race right beneath it. The paws stretch over a footprint, vanish in its hollow and reappear on the other lip.",
+          "cue": "The wind passes close.",
+          "transition": "Brake as the toes of two familiar boots enter from the left.",
+          "change": "The patch crosses the distance the maker cannot run.",
+          "carry": "The boots remain fixed.",
+          "caption": "The ridges rushing under the paws make the hare seem to run."
+        },
+        {
+          "id": 15,
+          "start": 32,
+          "end": 35.25,
+          "title": "Over the toes",
+          "take": "L",
+          "mode": "real",
+          "camera": "stay low and let the shadow pass",
+          "action": "The hare climbs over the creases in both boots and slides left past the heels. The rest of the diamond passes. Hold the sunlit sand just long enough to see the soles never shifted.",
+          "cue": "The line hums above us.",
+          "transition": "Tilt up the planted shins toward the source of the hum.",
+          "change": "The runner has reached the maker.",
+          "carry": "The kite continues to climb.",
+          "caption": "The hare runs over the boots. The boots have stayed exactly in place."
+        },
+        {
+          "id": 16,
+          "start": 35.25,
+          "end": 39,
+          "title": "The pull",
+          "take": "L",
+          "mode": "real",
+          "camera": "continue upward to his hands and face",
+          "action": "The winder tilts upward between his hands. Follow the line of his forearms to his face. Only now let him grin, chin tipped back into the sun.",
+          "cue": "A short surprised laugh.",
+          "transition": "Cut on the rising angle of the cord to the same diagonal across open sky.",
+          "change": "The maker feels the lift.",
+          "carry": "The winder is still held at his chest.",
+          "caption": "He tips the winder up. A grin catches up with the climb."
+        },
+        {
+          "id": 17,
+          "start": 39,
+          "end": 45,
+          "title": "The long diagonal",
+          "take": "M",
+          "mode": "real",
+          "camera": "wide from the same side, much more sky",
+          "action": "Pull wide on the diagonal from the maker to his climbing kite. Both people are where we first saw them. The child cups both hands around a grin. The sail steadies. The yellow patch catches the sun one last time.",
+          "cue": "Two small flaps, far away.",
+          "transition": "End on the second flap with the line still taut.",
+          "change": "The repair holds.",
+          "carry": "One kite aloft, both people in their original places.",
+          "caption": "The new diagonal reaches into the sky. Two empty hands cup a grin."
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "Which way does it run?",
+    "lead": "A side view ties the sun, the fixed line and the moving patch of light together.",
+    "cards": [
+      {
+        "ref": "03",
+        "title": "The starting mark",
+        "caption": "The child is downwind to the right. The low sun shines from the right through the sail, placing the shadow between them."
+      },
+      {
+        "ref": "10",
+        "title": "Loaded, still held",
+        "caption": "Both hands hold the frame. The white line is taut before the nod. The ribbon streams to the right."
+      },
+      {
+        "ref": "13",
+        "title": "Two directions",
+        "caption": "As the kite climbs it swings a little toward the seated pivot. A ray from the sun through the rising patch reaches farther left on the sand."
+      },
+      {
+        "ref": "15",
+        "title": "The crossing",
+        "caption": "The patch crosses the boots once. Keep the chair legs and soles in their original marks as the shade departs."
+      }
+    ],
+    "test": "Check the side projection. Approximate the patch at the bridle, with nine metres of line, a winder one metre up and sunlight at 25 degrees. At 1.4 metres high the patch casts light six metres from the maker. Near four metres high its light reaches his boots. Keep the child clear of the sunbeam."
+  },
+  "review": {
+    "source": "plan",
+    "title": "Watch the wind",
+    "rows": [
+      {
+        "time": "00.00–05.00",
+        "claim": "The illuminated shape has a source.",
+        "test": "Can you match the ear tips and stitch marks to the patch in the next angle?"
+      },
+      {
+        "time": "05.00–14.25",
+        "claim": "The first gust fails.",
+        "test": "Do the ribbon and line go slack while both hands keep the frame?"
+      },
+      {
+        "time": "14.25–26.25",
+        "claim": "The gust passes the maker before it reaches the child.",
+        "test": "Watch the grass, coat, cord and sail in order. Is the line taut and the child still holding on at the nod?"
+      },
+      {
+        "time": "26.25–30.00",
+        "claim": "The child lets go once.",
+        "test": "Is there an uninterrupted view of the opening hands, the rising kite and the line anchored at the chair?"
+      },
+      {
+        "time": "30.00–39.00",
+        "claim": "The bright patch does the running.",
+        "test": "Can you track it from the diamond to the unmoved boots? Does cloth stay aloft while its shadow crosses?"
+      },
+      {
+        "time": "39.00–45.00",
+        "claim": "The repair holds.",
+        "test": "Can you trace a single continuous line from the seated maker to the same patched kite?"
+      }
+    ],
+    "summary": "Watch once in silence. The failed start should make the nod matter. Listen a second time for the double flap, first close enough to touch, finally high above the beach."
+  }
+}

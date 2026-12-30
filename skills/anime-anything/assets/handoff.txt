@@ -1,0 +1,9 @@
+EDITOR ONLY — global {{in}}–{{out}}, clip {{ID}} of {{count}}, keep {{duration}}, transition {{cut and matching fact}}. {{Optional handle plan, audio bridge and check}}.
+
+GENERATION TEXT
+{{Local duration}} seconds. {{Format, treatment, fixed material or identity cues, verified local references}}.
+Begin full-frame on {{incoming physical state and framing}}. {{What is already changed}}. {{Motion already under way and direction}}.
+{{Compact geography and light for this clip}}.
+{{Locally renumbered and retimed views, first at 0.00, last ending at the clip duration. Update any internal timing, scene IDs and cut instructions.}}
+End on {{last visible state, framing and direction, motion to continue}}.
+{{Local sound treatment}}.

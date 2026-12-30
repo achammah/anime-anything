@@ -7,6 +7,7 @@ Python 3.9+ and the standard library only. ffmpeg is needed for `strip` and `tri
   anime.py check  prompt.txt --duration 45          test the prompt before paying for it
   anime.py sheet  sheet.txt --ref a.jpg --ref b.jpg --out sheet.png
   anime.py video  prompt.txt --sheet sheet.png --duration 45 --out draft.mp4
+  anime.py video  prompt.txt --opening first.png --duration 45 --out draft.mp4
   anime.py finish --job draft.mp4.json --out film.mp4
   anime.py strip  draft.mp4 --out strip.jpg         one picture of the whole film
   anime.py trim   film.mp4 --start 0.68 --out final.mp4
@@ -16,6 +17,11 @@ stop unless you pass --yes.
 """
 import argparse, base64, json, mimetypes, os, re, shutil, subprocess, sys, time
 import urllib.error, urllib.request
+from decimal import Decimal
+
+sys.dont_write_bytecode = True
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from check_timeline import timeline
 
 KLING_MIN, KLING_MAX = 3, 45
 KLING_CHARS = 52000
@@ -98,13 +104,10 @@ def read(path):
 
 # ---------------------------------------------------------------- check
 
-SHOT = re.compile(r"^\s*(\d{1,3})\s*\(\s*(\d+(?:\.\d+)?)\s*[–—-]\s*(\d+(?:\.\d+)?)\s*s?\s*[|,)]", re.M)
-
-
-def check_prompt(text, duration):
+def check_prompt(text, duration, opening=False):
     """Return (errors, warnings, facts). Errors stop a render."""
-    errors, warnings = [], []
-    shots = [(int(n), float(a), float(b)) for n, a, b in SHOT.findall(text)]
+    views, errors, warnings = timeline(text, 24, Decimal(str(duration)))
+    shots = [(n, float(a), float(b)) for n, a, b in views]
     foreign = sum(1 for c in text if ord(c) > 0x2E7F)
     used = (len(text) - foreign) / KLING_CHARS + foreign / 22000
 
@@ -112,36 +115,21 @@ def check_prompt(text, duration):
         errors.append(f"duration {duration:g}s is outside Kling 4.5's {KLING_MIN}-{KLING_MAX}s")
     if used > 1:
         errors.append(f"{len(text)} characters is over Kling 4.5's limit of {KLING_CHARS}")
-    if not re.search(r"@image_?1\b", text):
+    if not opening and not re.search(r"@image_?1\b", text):
         errors.append("the prompt never names @image1, so the model has no link to the sheet")
-    if not shots:
-        errors.append("no timed shots found. Write each as: 01 (0.00-1.50 | camera) action")
-    else:
-        if shots[0][1] != 0:
-            errors.append(f"the first shot starts at {shots[0][1]:g}s, not 0")
-        for (n1, a1, b1), (n2, a2, b2) in zip(shots, shots[1:]):
-            if n2 != n1 + 1:
-                errors.append(f"shot {n1:02d} is followed by shot {n2:02d}")
-            if abs(a2 - b1) > 1e-6:
-                word = "gap" if a2 > b1 else "overlap"
-                errors.append(f"{word} between shot {n1:02d} (ends {b1:g}s) and shot {n2:02d} (starts {a2:g}s)")
-        for n, a, b in shots:
-            if b <= a:
-                errors.append(f"shot {n:02d} ends before it starts ({a:g}-{b:g})")
-            elif b - a < 0.24:
-                warnings.append(f"shot {n:02d} lasts {b - a:.2f}s, fewer than 6 frames")
-        if abs(shots[-1][2] - duration) > 1e-6:
-            errors.append(f"the last shot ends at {shots[-1][2]:g}s but the film lasts {duration:g}s")
+    for n, a, b in shots:
+        if 0 < b - a < 0.24:
+            warnings.append(f"shot {n} lasts {b - a:.2f}s, fewer than 6 frames")
 
     low = text.lower()
-    if not re.search(r"\b(no|off|never|without|leave|keep)\b[^.\n]{0,90}\b(sheet|grid|numerals|numbers|panel edges)\b"
+    if not opening and not re.search(r"\b(no|off|never|without|leave|keep)\b[^.\n]{0,90}\b(sheet|grid|numerals|numbers|panel edges)\b"
                      r"|\b(sheet|grid)\b[^.\n]{0,90}\boff screen\b", low):
         warnings.append("nothing keeps the sheet itself out of the film (grid, numbers, panel edges)")
     if not re.search(r"\b(sound|audio|music|voice)", low):
         warnings.append("no sound direction. Kling 4.5 writes its own audio if you do not")
-    if "faithful" not in low:
+    if not opening and "faithful" not in low:
         warnings.append("no line asks for faces faithful to the sheet")
-    if not re.search(r"\bpanels?\s+\d|^\s*\d\s+\w+.*\d\s+face|【panel map", low, re.M):
+    if not opening and not re.search(r"\bpanels?\s+\d|^\s*\d\s+\w+.*\d\s+face|【panel map", low, re.M):
         warnings.append("no panel numbers, so the model must guess which face belongs to whom")
 
     facts = {"characters": len(text), "shots": len(shots),
@@ -150,7 +138,7 @@ def check_prompt(text, duration):
 
 
 def cmd_check(a):
-    errors, warnings, facts = check_prompt(read(a.prompt), a.duration)
+    errors, warnings, facts = check_prompt(read(a.prompt), a.duration, a.opening)
     print(f"{facts['shots']} shots, {facts['average_shot_s']}s on average, "
           f"{facts['characters']} of {KLING_CHARS} characters")
     for w in warnings:
@@ -283,7 +271,9 @@ def tokens(text, provider):
 
 def cmd_video(a):
     text = read(a.prompt)
-    errors, warnings, _ = check_prompt(text, a.duration)
+    if bool(a.sheet) == bool(a.opening):
+        die("give either --sheet (a numbered reference) or --opening (the literal first frame)")
+    errors, warnings, _ = check_prompt(text, a.duration, bool(a.opening))
     for w in warnings:
         print(f"warning: {w}")
     if errors and not a.force:
@@ -295,20 +285,27 @@ def cmd_video(a):
         die("fal takes one image. Put everything on one sheet, or use atlas")
     if len(a.sheet) > 9:
         die("Kling 4.5 takes at most 9 images")
-    sheets = [data_uri(s) for s in a.sheet]
+    if p == "fal" and a.sheet:
+        print("warning: fal uses the picture as the first frame, so the film opens on the sheet. "
+              "Trim it afterwards, or draw an opening picture and pass --opening")
+    pictures = [data_uri(s) for s in a.sheet or [a.opening]]
+    if p == "atlas" and any(u.startswith("data:image/webp") for u in pictures):
+        die("Atlas Cloud takes PNG or JPEG here, not WebP")
     gate(PRICE[p].get(a.resolution, 0) * a.duration, a.yes, f"{a.duration}s at {a.resolution} on {p}")
     k, text = key(p), tokens(text, p)
     if p == "atlas":
         res = http("POST", f"{ATLAS}/generateVideo", {"Authorization": f"Bearer {k}"},
                    {"model": "kwaivgi/kling-v4.5-preview/image-to-video", "prompt": text,
-                    "reference_images": sheets, "aspect_ratio": a.aspect,
+                    # The two slots exclude each other, and a first frame sets the shape itself.
+                    **({"image": pictures[0]} if a.opening else
+                       {"reference_images": pictures, "aspect_ratio": a.aspect}),
                     "duration": a.duration, "resolution": a.resolution})
         job = {"provider": p, "id": res["data"]["id"], "duration": a.duration, "resolution": a.resolution}
         note(job, a.out)
         url = wait_atlas(job["id"], k)
     else:
         sub = http("POST", f"{FAL}/image-to-video", {"Authorization": f"Key {k}"},
-                   {"prompt": text, "start_image_url": sheets[0],
+                   {"prompt": text, "start_image_url": pictures[0],
                     "duration": a.duration, "resolution": a.resolution})
         job = {"provider": p, "id": sub["request_id"], "duration": a.duration, "resolution": a.resolution}
         note(job, a.out)
@@ -377,6 +374,7 @@ def main():
 
     c = sub.add_parser("check"); c.set_defaults(f=cmd_check)
     c.add_argument("prompt"); c.add_argument("--duration", type=float, required=True)
+    c.add_argument("--opening", action="store_true", help="the film uses an opening picture, not a sheet")
 
     c = sub.add_parser("sheet"); c.set_defaults(f=cmd_sheet)
     c.add_argument("prompt"); c.add_argument("--ref", action="append", default=[])
@@ -384,7 +382,8 @@ def main():
     c.add_argument("--model")
 
     c = sub.add_parser("video"); c.set_defaults(f=cmd_video)
-    c.add_argument("prompt"); c.add_argument("--sheet", action="append", required=True)
+    c.add_argument("prompt"); c.add_argument("--sheet", action="append", default=[], help="numbered reference sheet")
+    c.add_argument("--opening", help="one in-world picture used as the literal first frame")
     c.add_argument("--duration", type=int, required=True); c.add_argument("--out", required=True)
     c.add_argument("--resolution", choices=["480p", "1080p"], default="480p")
     c.add_argument("--aspect", choices=["16:9", "9:16", "1:1", "4:3", "3:4", "21:9"], default="16:9")

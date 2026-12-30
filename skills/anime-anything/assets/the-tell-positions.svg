@@ -1,0 +1,1004 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="840" viewBox="0 0 1920 840"><title>The Tell — four positions from White’s seat</title>
+<rect width="1920" height="840" fill="#141e2b"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#f3ead9">
+<text x="58" y="62" font-size="20" fill="#f4c38e" font-weight="700">THE TELL     /     CONTINUITY STUDY                                                45 SECONDS       •       WHITE AT BOTTOM</text>
+<text x="58" y="127" font-size="45" fill="#f3ead9" font-weight="700">The square Yann leaves behind</text>
+<text x="1030" y="90" font-size="22" fill="#f3ead9" font-weight="400">The white queen threatens the rook on e5. Hassan offers his queen.</text>
+<text x="1030" y="125" font-size="22" fill="#f3ead9" font-weight="400">Once the white rook abandons c1, the back rank is exposed.</text>
+<path d="M59 168 h400" stroke="#516171" stroke-width="2"/>
+<text x="59" y="213" font-size="27" fill="#f3ead9" font-weight="700">A     Black to move</text>
+<g transform="translate(34 201) scale(.5)"><g font-family="sans-serif" text-anchor="middle" fill="#f3ead9">
+<text x="450" y="40" font-size="24"></text>
+<text font-size="22" x="100" y="80">a</text>
+<text font-size="22" x="100" y="928">a</text>
+<text font-size="22" x="200" y="80">b</text>
+<text font-size="22" x="200" y="928">b</text>
+<text font-size="22" x="300" y="80">c</text>
+<text font-size="22" x="300" y="928">c</text>
+<text font-size="22" x="400" y="80">d</text>
+<text font-size="22" x="400" y="928">d</text>
+<text font-size="22" x="500" y="80">e</text>
+<text font-size="22" x="500" y="928">e</text>
+<text font-size="22" x="600" y="80">f</text>
+<text font-size="22" x="600" y="928">f</text>
+<text font-size="22" x="700" y="80">g</text>
+<text font-size="22" x="700" y="928">g</text>
+<text font-size="22" x="800" y="80">h</text>
+<text font-size="22" x="800" y="928">h</text>
+<text font-size="22" x="24" y="152">8</text>
+<text font-size="22" x="876" y="152">8</text>
+<g data-square="a8" transform="translate(100 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b8" transform="translate(200 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c8" transform="translate(300 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d8" transform="translate(400 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e8" transform="translate(500 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f8" transform="translate(600 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g8" transform="translate(700 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+<title>g8 Black king</title>
+<path data-piece="k" d="M-17 16 Q-10 5 -12 -3 Q-31 -23 -4 -21 V-26 H-11 V-32 H-4 V-39 H4 V-32 H11 V-26 H4 V-21 Q31 -23 12 -3 Q10 5 17 16 Z M-12 -3 H12 M-11 2 H11 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#141a26" stroke="#fad69d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="h8" transform="translate(800 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="252">7</text>
+<text font-size="22" x="876" y="252">7</text>
+<g data-square="a7" transform="translate(100 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b7" transform="translate(200 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c7" transform="translate(300 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d7" transform="translate(400 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e7" transform="translate(500 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f7" transform="translate(600 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g7" transform="translate(700 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>g7 Black pawn</title>
+<path data-piece="p" d="M-17 17 Q-6 7 -8 -2 A13 13 0 1 1 8 -2 Q6 7 17 17 Z M-9 -1 H9 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(0.86)" fill="#141a26" stroke="#fad69d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="h7" transform="translate(800 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="352">6</text>
+<text font-size="22" x="876" y="352">6</text>
+<g data-square="a6" transform="translate(100 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b6" transform="translate(200 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c6" transform="translate(300 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d6" transform="translate(400 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>d6 White queen</title>
+<path data-piece="Q" d="M-18 17 Q-9 5 -16 -6 L-25 -29 L-12 -16 L-8 -32 L0 -18 L8 -32 L12 -16 L25 -29 L16 -6 Q9 5 18 17 Z M-16 -6 H16 M-13 0 H13 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="e6" transform="translate(500 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f6" transform="translate(600 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g6" transform="translate(700 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h6" transform="translate(800 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="452">5</text>
+<text font-size="22" x="876" y="452">5</text>
+<g data-square="a5" transform="translate(100 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b5" transform="translate(200 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c5" transform="translate(300 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d5" transform="translate(400 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e5" transform="translate(500 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>e5 Black rook</title>
+<path data-piece="r" d="M-19 17 L-15 12 V-8 L-23 -15 V-28 H-13 V-20 H-5 V-28 H5 V-20 H13 V-28 H23 V-15 L15 -8 V12 L19 17 Z M-22 -15 H22 M-15 -8 H15 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#141a26" stroke="#fad69d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="f5" transform="translate(600 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g5" transform="translate(700 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h5" transform="translate(800 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="552">4</text>
+<text font-size="22" x="876" y="552">4</text>
+<g data-square="a4" transform="translate(100 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b4" transform="translate(200 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c4" transform="translate(300 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d4" transform="translate(400 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e4" transform="translate(500 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f4" transform="translate(600 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g4" transform="translate(700 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h4" transform="translate(800 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="652">3</text>
+<text font-size="22" x="876" y="652">3</text>
+<g data-square="a3" transform="translate(100 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b3" transform="translate(200 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+<title>b3 Black queen</title>
+<path data-piece="q" d="M-18 17 Q-9 5 -16 -6 L-25 -29 L-12 -16 L-8 -32 L0 -18 L8 -32 L12 -16 L25 -29 L16 -6 Q9 5 18 17 Z M-16 -6 H16 M-13 0 H13 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#141a26" stroke="#fad69d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="c3" transform="translate(300 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d3" transform="translate(400 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e3" transform="translate(500 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f3" transform="translate(600 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g3" transform="translate(700 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h3" transform="translate(800 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="752">2</text>
+<text font-size="22" x="876" y="752">2</text>
+<g data-square="a2" transform="translate(100 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b2" transform="translate(200 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c2" transform="translate(300 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d2" transform="translate(400 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e2" transform="translate(500 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f2" transform="translate(600 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g2" transform="translate(700 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+<title>g2 White pawn</title>
+<path data-piece="P" d="M-17 17 Q-6 7 -8 -2 A13 13 0 1 1 8 -2 Q6 7 17 17 Z M-9 -1 H9 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(0.86)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="h2" transform="translate(800 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>h2 White pawn</title>
+<path data-piece="P" d="M-17 17 Q-6 7 -8 -2 A13 13 0 1 1 8 -2 Q6 7 17 17 Z M-9 -1 H9 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(0.86)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text font-size="22" x="24" y="852">1</text>
+<text font-size="22" x="876" y="852">1</text>
+<g data-square="a1" transform="translate(100 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b1" transform="translate(200 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c1" transform="translate(300 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>c1 White rook</title>
+<path data-piece="R" d="M-19 17 L-15 12 V-8 L-23 -15 V-28 H-13 V-20 H-5 V-28 H5 V-20 H13 V-28 H23 V-15 L15 -8 V12 L19 17 Z M-22 -15 H22 M-15 -8 H15 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="d1" transform="translate(400 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e1" transform="translate(500 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f1" transform="translate(600 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g1" transform="translate(700 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h1" transform="translate(800 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+<title>h1 White king</title>
+<path data-piece="K" d="M-17 16 Q-10 5 -12 -3 Q-31 -23 -4 -21 V-26 H-11 V-32 H-4 V-39 H4 V-32 H11 V-26 H4 V-21 Q31 -23 12 -3 Q10 5 17 16 Z M-12 -3 H12 M-11 2 H11 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g></g>
+<text x="59" y="711" font-size="17" fill="#f4c38e" font-weight="700">VIEWS  01–05    /    9 ON BOARD</text>
+<text x="59" y="754" font-size="19" fill="#f3ead9" font-weight="400">White attacks the rook on e5.</text>
+<text x="59" y="784" font-size="19" fill="#f3ead9" font-weight="400">White’s king has two pawns above it.</text>
+<path d="M525 168 h400" stroke="#516171" stroke-width="2"/>
+<text x="525" y="213" font-size="27" fill="#f3ead9" font-weight="700">B     1… Qc3</text>
+<g transform="translate(500 201) scale(.5)"><g font-family="sans-serif" text-anchor="middle" fill="#f3ead9">
+<text x="450" y="40" font-size="24"></text>
+<text font-size="22" x="100" y="80">a</text>
+<text font-size="22" x="100" y="928">a</text>
+<text font-size="22" x="200" y="80">b</text>
+<text font-size="22" x="200" y="928">b</text>
+<text font-size="22" x="300" y="80">c</text>
+<text font-size="22" x="300" y="928">c</text>
+<text font-size="22" x="400" y="80">d</text>
+<text font-size="22" x="400" y="928">d</text>
+<text font-size="22" x="500" y="80">e</text>
+<text font-size="22" x="500" y="928">e</text>
+<text font-size="22" x="600" y="80">f</text>
+<text font-size="22" x="600" y="928">f</text>
+<text font-size="22" x="700" y="80">g</text>
+<text font-size="22" x="700" y="928">g</text>
+<text font-size="22" x="800" y="80">h</text>
+<text font-size="22" x="800" y="928">h</text>
+<text font-size="22" x="24" y="152">8</text>
+<text font-size="22" x="876" y="152">8</text>
+<g data-square="a8" transform="translate(100 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b8" transform="translate(200 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c8" transform="translate(300 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d8" transform="translate(400 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e8" transform="translate(500 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f8" transform="translate(600 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g8" transform="translate(700 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+<title>g8 Black king</title>
+<path data-piece="k" d="M-17 16 Q-10 5 -12 -3 Q-31 -23 -4 -21 V-26 H-11 V-32 H-4 V-39 H4 V-32 H11 V-26 H4 V-21 Q31 -23 12 -3 Q10 5 17 16 Z M-12 -3 H12 M-11 2 H11 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#141a26" stroke="#fad69d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="h8" transform="translate(800 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="252">7</text>
+<text font-size="22" x="876" y="252">7</text>
+<g data-square="a7" transform="translate(100 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b7" transform="translate(200 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c7" transform="translate(300 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d7" transform="translate(400 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e7" transform="translate(500 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f7" transform="translate(600 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g7" transform="translate(700 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>g7 Black pawn</title>
+<path data-piece="p" d="M-17 17 Q-6 7 -8 -2 A13 13 0 1 1 8 -2 Q6 7 17 17 Z M-9 -1 H9 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(0.86)" fill="#141a26" stroke="#fad69d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="h7" transform="translate(800 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="352">6</text>
+<text font-size="22" x="876" y="352">6</text>
+<g data-square="a6" transform="translate(100 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b6" transform="translate(200 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c6" transform="translate(300 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d6" transform="translate(400 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>d6 White queen</title>
+<path data-piece="Q" d="M-18 17 Q-9 5 -16 -6 L-25 -29 L-12 -16 L-8 -32 L0 -18 L8 -32 L12 -16 L25 -29 L16 -6 Q9 5 18 17 Z M-16 -6 H16 M-13 0 H13 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="e6" transform="translate(500 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f6" transform="translate(600 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g6" transform="translate(700 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h6" transform="translate(800 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="452">5</text>
+<text font-size="22" x="876" y="452">5</text>
+<g data-square="a5" transform="translate(100 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b5" transform="translate(200 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c5" transform="translate(300 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d5" transform="translate(400 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e5" transform="translate(500 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>e5 Black rook</title>
+<path data-piece="r" d="M-19 17 L-15 12 V-8 L-23 -15 V-28 H-13 V-20 H-5 V-28 H5 V-20 H13 V-28 H23 V-15 L15 -8 V12 L19 17 Z M-22 -15 H22 M-15 -8 H15 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#141a26" stroke="#fad69d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="f5" transform="translate(600 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g5" transform="translate(700 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h5" transform="translate(800 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="552">4</text>
+<text font-size="22" x="876" y="552">4</text>
+<g data-square="a4" transform="translate(100 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b4" transform="translate(200 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c4" transform="translate(300 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d4" transform="translate(400 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e4" transform="translate(500 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f4" transform="translate(600 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g4" transform="translate(700 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h4" transform="translate(800 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="652">3</text>
+<text font-size="22" x="876" y="652">3</text>
+<g data-square="a3" transform="translate(100 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b3" transform="translate(200 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c3" transform="translate(300 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>c3 Black queen</title>
+<path data-piece="q" d="M-18 17 Q-9 5 -16 -6 L-25 -29 L-12 -16 L-8 -32 L0 -18 L8 -32 L12 -16 L25 -29 L16 -6 Q9 5 18 17 Z M-16 -6 H16 M-13 0 H13 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#141a26" stroke="#fad69d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="d3" transform="translate(400 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e3" transform="translate(500 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f3" transform="translate(600 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g3" transform="translate(700 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h3" transform="translate(800 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="752">2</text>
+<text font-size="22" x="876" y="752">2</text>
+<g data-square="a2" transform="translate(100 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b2" transform="translate(200 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c2" transform="translate(300 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d2" transform="translate(400 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e2" transform="translate(500 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f2" transform="translate(600 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g2" transform="translate(700 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+<title>g2 White pawn</title>
+<path data-piece="P" d="M-17 17 Q-6 7 -8 -2 A13 13 0 1 1 8 -2 Q6 7 17 17 Z M-9 -1 H9 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(0.86)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="h2" transform="translate(800 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>h2 White pawn</title>
+<path data-piece="P" d="M-17 17 Q-6 7 -8 -2 A13 13 0 1 1 8 -2 Q6 7 17 17 Z M-9 -1 H9 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(0.86)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text font-size="22" x="24" y="852">1</text>
+<text font-size="22" x="876" y="852">1</text>
+<g data-square="a1" transform="translate(100 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b1" transform="translate(200 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c1" transform="translate(300 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>c1 White rook</title>
+<path data-piece="R" d="M-19 17 L-15 12 V-8 L-23 -15 V-28 H-13 V-20 H-5 V-28 H5 V-20 H13 V-28 H23 V-15 L15 -8 V12 L19 17 Z M-22 -15 H22 M-15 -8 H15 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="d1" transform="translate(400 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e1" transform="translate(500 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f1" transform="translate(600 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g1" transform="translate(700 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h1" transform="translate(800 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+<title>h1 White king</title>
+<path data-piece="K" d="M-17 16 Q-10 5 -12 -3 Q-31 -23 -4 -21 V-26 H-11 V-32 H-4 V-39 H4 V-32 H11 V-26 H4 V-21 Q31 -23 12 -3 Q10 5 17 16 Z M-12 -3 H12 M-11 2 H11 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g></g>
+<text x="525" y="711" font-size="17" fill="#f4c38e" font-weight="700">FROM  06    /    9 ON BOARD</text>
+<text x="525" y="754" font-size="19" fill="#f3ead9" font-weight="400">The queen now guards e5 via d4.</text>
+<text x="525" y="784" font-size="19" fill="#f3ead9" font-weight="400">The feint leaves d6 unchanged.</text>
+<path d="M991 168 h400" stroke="#516171" stroke-width="2"/>
+<text x="991" y="213" font-size="27" fill="#f3ead9" font-weight="700">C     2. Rxc3</text>
+<g transform="translate(966 201) scale(.5)"><g font-family="sans-serif" text-anchor="middle" fill="#f3ead9">
+<text x="450" y="40" font-size="24"></text>
+<text font-size="22" x="100" y="80">a</text>
+<text font-size="22" x="100" y="928">a</text>
+<text font-size="22" x="200" y="80">b</text>
+<text font-size="22" x="200" y="928">b</text>
+<text font-size="22" x="300" y="80">c</text>
+<text font-size="22" x="300" y="928">c</text>
+<text font-size="22" x="400" y="80">d</text>
+<text font-size="22" x="400" y="928">d</text>
+<text font-size="22" x="500" y="80">e</text>
+<text font-size="22" x="500" y="928">e</text>
+<text font-size="22" x="600" y="80">f</text>
+<text font-size="22" x="600" y="928">f</text>
+<text font-size="22" x="700" y="80">g</text>
+<text font-size="22" x="700" y="928">g</text>
+<text font-size="22" x="800" y="80">h</text>
+<text font-size="22" x="800" y="928">h</text>
+<text font-size="22" x="24" y="152">8</text>
+<text font-size="22" x="876" y="152">8</text>
+<g data-square="a8" transform="translate(100 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b8" transform="translate(200 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c8" transform="translate(300 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d8" transform="translate(400 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e8" transform="translate(500 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f8" transform="translate(600 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g8" transform="translate(700 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+<title>g8 Black king</title>
+<path data-piece="k" d="M-17 16 Q-10 5 -12 -3 Q-31 -23 -4 -21 V-26 H-11 V-32 H-4 V-39 H4 V-32 H11 V-26 H4 V-21 Q31 -23 12 -3 Q10 5 17 16 Z M-12 -3 H12 M-11 2 H11 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#141a26" stroke="#fad69d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="h8" transform="translate(800 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="252">7</text>
+<text font-size="22" x="876" y="252">7</text>
+<g data-square="a7" transform="translate(100 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b7" transform="translate(200 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c7" transform="translate(300 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d7" transform="translate(400 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e7" transform="translate(500 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f7" transform="translate(600 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g7" transform="translate(700 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>g7 Black pawn</title>
+<path data-piece="p" d="M-17 17 Q-6 7 -8 -2 A13 13 0 1 1 8 -2 Q6 7 17 17 Z M-9 -1 H9 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(0.86)" fill="#141a26" stroke="#fad69d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="h7" transform="translate(800 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="352">6</text>
+<text font-size="22" x="876" y="352">6</text>
+<g data-square="a6" transform="translate(100 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b6" transform="translate(200 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c6" transform="translate(300 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d6" transform="translate(400 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>d6 White queen</title>
+<path data-piece="Q" d="M-18 17 Q-9 5 -16 -6 L-25 -29 L-12 -16 L-8 -32 L0 -18 L8 -32 L12 -16 L25 -29 L16 -6 Q9 5 18 17 Z M-16 -6 H16 M-13 0 H13 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="e6" transform="translate(500 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f6" transform="translate(600 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g6" transform="translate(700 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h6" transform="translate(800 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="452">5</text>
+<text font-size="22" x="876" y="452">5</text>
+<g data-square="a5" transform="translate(100 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b5" transform="translate(200 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c5" transform="translate(300 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d5" transform="translate(400 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e5" transform="translate(500 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>e5 Black rook</title>
+<path data-piece="r" d="M-19 17 L-15 12 V-8 L-23 -15 V-28 H-13 V-20 H-5 V-28 H5 V-20 H13 V-28 H23 V-15 L15 -8 V12 L19 17 Z M-22 -15 H22 M-15 -8 H15 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#141a26" stroke="#fad69d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="f5" transform="translate(600 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g5" transform="translate(700 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h5" transform="translate(800 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="552">4</text>
+<text font-size="22" x="876" y="552">4</text>
+<g data-square="a4" transform="translate(100 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b4" transform="translate(200 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c4" transform="translate(300 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d4" transform="translate(400 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e4" transform="translate(500 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f4" transform="translate(600 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g4" transform="translate(700 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h4" transform="translate(800 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="652">3</text>
+<text font-size="22" x="876" y="652">3</text>
+<g data-square="a3" transform="translate(100 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b3" transform="translate(200 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c3" transform="translate(300 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>c3 White rook</title>
+<path data-piece="R" d="M-19 17 L-15 12 V-8 L-23 -15 V-28 H-13 V-20 H-5 V-28 H5 V-20 H13 V-28 H23 V-15 L15 -8 V12 L19 17 Z M-22 -15 H22 M-15 -8 H15 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="d3" transform="translate(400 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e3" transform="translate(500 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f3" transform="translate(600 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g3" transform="translate(700 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h3" transform="translate(800 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="752">2</text>
+<text font-size="22" x="876" y="752">2</text>
+<g data-square="a2" transform="translate(100 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b2" transform="translate(200 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c2" transform="translate(300 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d2" transform="translate(400 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e2" transform="translate(500 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f2" transform="translate(600 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g2" transform="translate(700 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+<title>g2 White pawn</title>
+<path data-piece="P" d="M-17 17 Q-6 7 -8 -2 A13 13 0 1 1 8 -2 Q6 7 17 17 Z M-9 -1 H9 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(0.86)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="h2" transform="translate(800 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>h2 White pawn</title>
+<path data-piece="P" d="M-17 17 Q-6 7 -8 -2 A13 13 0 1 1 8 -2 Q6 7 17 17 Z M-9 -1 H9 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(0.86)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text font-size="22" x="24" y="852">1</text>
+<text font-size="22" x="876" y="852">1</text>
+<g data-square="a1" transform="translate(100 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b1" transform="translate(200 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c1" transform="translate(300 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d1" transform="translate(400 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e1" transform="translate(500 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f1" transform="translate(600 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g1" transform="translate(700 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h1" transform="translate(800 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+<title>h1 White king</title>
+<path data-piece="K" d="M-17 16 Q-10 5 -12 -3 Q-31 -23 -4 -21 V-26 H-11 V-32 H-4 V-39 H4 V-32 H11 V-26 H4 V-21 Q31 -23 12 -3 Q10 5 17 16 Z M-12 -3 H12 M-11 2 H11 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g></g>
+<text x="991" y="711" font-size="17" fill="#f4c38e" font-weight="700">FROM  18    /    8 ON BOARD</text>
+<text x="991" y="754" font-size="19" fill="#f3ead9" font-weight="400">The black queen is off the board.</text>
+<text x="991" y="784" font-size="19" fill="#f3ead9" font-weight="400">c1 is empty. The rook is on c3.</text>
+<path d="M1457 168 h400" stroke="#516171" stroke-width="2"/>
+<text x="1457" y="213" font-size="27" fill="#f3ead9" font-weight="700">D     2… Re1#</text>
+<g transform="translate(1432 201) scale(.5)"><g font-family="sans-serif" text-anchor="middle" fill="#f3ead9">
+<text x="450" y="40" font-size="24"></text>
+<text font-size="22" x="100" y="80">a</text>
+<text font-size="22" x="100" y="928">a</text>
+<text font-size="22" x="200" y="80">b</text>
+<text font-size="22" x="200" y="928">b</text>
+<text font-size="22" x="300" y="80">c</text>
+<text font-size="22" x="300" y="928">c</text>
+<text font-size="22" x="400" y="80">d</text>
+<text font-size="22" x="400" y="928">d</text>
+<text font-size="22" x="500" y="80">e</text>
+<text font-size="22" x="500" y="928">e</text>
+<text font-size="22" x="600" y="80">f</text>
+<text font-size="22" x="600" y="928">f</text>
+<text font-size="22" x="700" y="80">g</text>
+<text font-size="22" x="700" y="928">g</text>
+<text font-size="22" x="800" y="80">h</text>
+<text font-size="22" x="800" y="928">h</text>
+<text font-size="22" x="24" y="152">8</text>
+<text font-size="22" x="876" y="152">8</text>
+<g data-square="a8" transform="translate(100 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b8" transform="translate(200 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c8" transform="translate(300 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d8" transform="translate(400 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e8" transform="translate(500 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f8" transform="translate(600 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g8" transform="translate(700 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+<title>g8 Black king</title>
+<path data-piece="k" d="M-17 16 Q-10 5 -12 -3 Q-31 -23 -4 -21 V-26 H-11 V-32 H-4 V-39 H4 V-32 H11 V-26 H4 V-21 Q31 -23 12 -3 Q10 5 17 16 Z M-12 -3 H12 M-11 2 H11 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#141a26" stroke="#fad69d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="h8" transform="translate(800 144)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="252">7</text>
+<text font-size="22" x="876" y="252">7</text>
+<g data-square="a7" transform="translate(100 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b7" transform="translate(200 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c7" transform="translate(300 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d7" transform="translate(400 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e7" transform="translate(500 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f7" transform="translate(600 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g7" transform="translate(700 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>g7 Black pawn</title>
+<path data-piece="p" d="M-17 17 Q-6 7 -8 -2 A13 13 0 1 1 8 -2 Q6 7 17 17 Z M-9 -1 H9 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(0.86)" fill="#141a26" stroke="#fad69d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="h7" transform="translate(800 244)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="352">6</text>
+<text font-size="22" x="876" y="352">6</text>
+<g data-square="a6" transform="translate(100 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b6" transform="translate(200 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c6" transform="translate(300 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d6" transform="translate(400 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>d6 White queen</title>
+<path data-piece="Q" d="M-18 17 Q-9 5 -16 -6 L-25 -29 L-12 -16 L-8 -32 L0 -18 L8 -32 L12 -16 L25 -29 L16 -6 Q9 5 18 17 Z M-16 -6 H16 M-13 0 H13 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="e6" transform="translate(500 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f6" transform="translate(600 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g6" transform="translate(700 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h6" transform="translate(800 344)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="452">5</text>
+<text font-size="22" x="876" y="452">5</text>
+<g data-square="a5" transform="translate(100 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b5" transform="translate(200 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c5" transform="translate(300 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d5" transform="translate(400 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e5" transform="translate(500 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f5" transform="translate(600 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g5" transform="translate(700 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h5" transform="translate(800 444)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="552">4</text>
+<text font-size="22" x="876" y="552">4</text>
+<g data-square="a4" transform="translate(100 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b4" transform="translate(200 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c4" transform="translate(300 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d4" transform="translate(400 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e4" transform="translate(500 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f4" transform="translate(600 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g4" transform="translate(700 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h4" transform="translate(800 544)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="652">3</text>
+<text font-size="22" x="876" y="652">3</text>
+<g data-square="a3" transform="translate(100 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b3" transform="translate(200 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c3" transform="translate(300 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>c3 White rook</title>
+<path data-piece="R" d="M-19 17 L-15 12 V-8 L-23 -15 V-28 H-13 V-20 H-5 V-28 H5 V-20 H13 V-28 H23 V-15 L15 -8 V12 L19 17 Z M-22 -15 H22 M-15 -8 H15 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="d3" transform="translate(400 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e3" transform="translate(500 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f3" transform="translate(600 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g3" transform="translate(700 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h3" transform="translate(800 644)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<text font-size="22" x="24" y="752">2</text>
+<text font-size="22" x="876" y="752">2</text>
+<g data-square="a2" transform="translate(100 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b2" transform="translate(200 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c2" transform="translate(300 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d2" transform="translate(400 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e2" transform="translate(500 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="f2" transform="translate(600 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g2" transform="translate(700 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+<title>g2 White pawn</title>
+<path data-piece="P" d="M-17 17 Q-6 7 -8 -2 A13 13 0 1 1 8 -2 Q6 7 17 17 Z M-9 -1 H9 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(0.86)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="h2" transform="translate(800 744)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>h2 White pawn</title>
+<path data-piece="P" d="M-17 17 Q-6 7 -8 -2 A13 13 0 1 1 8 -2 Q6 7 17 17 Z M-9 -1 H9 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(0.86)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text font-size="22" x="24" y="852">1</text>
+<text font-size="22" x="876" y="852">1</text>
+<g data-square="a1" transform="translate(100 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="b1" transform="translate(200 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="c1" transform="translate(300 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="d1" transform="translate(400 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="e1" transform="translate(500 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+<title>e1 Black rook</title>
+<path data-piece="r" d="M-19 17 L-15 12 V-8 L-23 -15 V-28 H-13 V-20 H-5 V-28 H5 V-20 H13 V-28 H23 V-15 L15 -8 V12 L19 17 Z M-22 -15 H22 M-15 -8 H15 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#141a26" stroke="#fad69d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-square="f1" transform="translate(600 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="g1" transform="translate(700 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#956342" stroke="#472f20" stroke-width="1.5"/>
+</g>
+<g data-square="h1" transform="translate(800 844)">
+<rect x="-50" y="-50" width="100" height="100" fill="#eed2a9" stroke="#472f20" stroke-width="1.5"/>
+<title>h1 White king</title>
+<path data-piece="K" d="M-17 16 Q-10 5 -12 -3 Q-31 -23 -4 -21 V-26 H-11 V-32 H-4 V-39 H4 V-32 H11 V-26 H4 V-21 Q31 -23 12 -3 Q10 5 17 16 Z M-12 -3 H12 M-11 2 H11 M-20 17 H20 L25 23 V29 H-25 V23 Z M-24 23 H24" transform="scale(1)" fill="#fff9e9" stroke="#171624" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g></g>
+<text x="1457" y="711" font-size="17" fill="#f4c38e" font-weight="700">FROM  27    /    8 ON BOARD</text>
+<text x="1457" y="754" font-size="19" fill="#f3ead9" font-weight="400">The rook checks across f1 and g1.</text>
+<text x="1457" y="784" font-size="19" fill="#f3ead9" font-weight="400">The pawns still block g2 and h2.</text>
+</g></svg>

@@ -1,0 +1,52 @@
+{
+  "title": "{{film title}}",
+  "subtitle": "{{short subject and approach}}",
+  "seconds": 45,
+  "fps": 24,
+  "aspect": "16:9",
+  "opening": "{{what is already visible and in motion on first frame}}",
+  "direction": "{{visual intent, real references, specific identities or design, space, rules and rhythm}}",
+  "sound": "{{language and audio treatment or exact silence}}",
+  "scenes": [
+    {
+      "title": "{{scene}}",
+      "outcome": "{{visible change by scene end}}",
+      "rhythm": "{{how the pulse changes and where it leads, for review only}}",
+      "shots": [
+        {
+          "id": 1,
+          "start": 0,
+          "end": 45,
+          "title": "{{shot name}}",
+          "take": "A",
+          "mode": "real",
+          "camera": "{{first composition, perspective, relationship revealed by movement or stillness}}",
+          "action": "{{timed prose from the incoming gesture through the memorable drawing and consequence, including local style and rhythm}}",
+          "change": "{{what the audience discovers and which later act depends on it}}",
+          "carry": "{{what remains true through the cut}}",
+          "caption": "{{short action and purpose for the PDF}}",
+          "cue": "",
+          "transition": "{{one visible or audible handoff to the next view or the final release}}",
+          "frame": "frames/01.png",
+          "kind": "art"
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "title": "{{relationship at stake}}",
+    "lead": "{{what has to be true}}",
+    "cards": [
+      {"ref": "01", "title": "{{evidence}}", "caption": "{{what is visible and why it matters}}"}
+    ],
+    "test": "{{independent test or plausible alternative reading and why it fails}}"
+  },
+  "review": {
+    "source": "plan",
+    "title": "{{first render checks}}",
+    "rows": [
+      {"time": "{{time or ID}}", "claim": "{{intended read}}", "test": "{{observable acceptance test}}"}
+    ],
+    "summary": "{{decisive test at normal speed}}"
+  }
+}
