@@ -1,0 +1,9 @@
+{
+  "name": "anime-anything",
+  "description": "Turn photos and one sentence into an anime film: a reference sheet and a timed prompt for Kling 4.5.",
+  "version": "1.0.0",
+  "author": { "name": "Assem Chammah", "url": "https://github.com/achammah" },
+  "homepage": "https://github.com/achammah/anime-anything",
+  "license": "MIT",
+  "keywords": ["anime", "kling", "video", "nano-banana", "gpt-image", "prompt"]
+}

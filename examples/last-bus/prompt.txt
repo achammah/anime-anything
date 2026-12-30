@@ -1,0 +1,37 @@
+Full screen, inside panel 8 of @image1, already alive. Rain falls on a tiny country bus stop at dusk. One yellow lamp. A small red robot stands alone at the edge of the wet road under a navy umbrella far too big for him.
+
+LAST BUS   /   15 seconds   /   24 fps   /   16:9
+
+A robot has one job, keep the parcel dry. The umbrella tilts three times. First to protect the parcel. Then, against orders, to protect a cat. The last time the cat pays him back. Quiet film. Six shots, the camera barely breathes, the rain never stops.
+
+STYLE & CAMERA
+Hand-painted Japanese animated feature film. Soft dark-brown ink of even weight, gentle shadows, watercolour and gouache backgrounds with visible brush edges. Small, exact, tender movements. Every shot holds something that moves to its last frame, a drop on a rim, a whisker, a ripple in the road. Low camera at the height of the robot's eyes. Slow pushes only. Clean contours, no blur.
+
+CAST & PANEL MAP
+Use @image1 as design reference only. Two characters, one robot and one cat. Nobody else.
+BOLT, on the LEFT of every two-shot facing right, 100% faithful to @image1 panels 1, 2, 3 and 4. Small tomato-red metal body, chipped left shoulder, two round cream eyes on dark glass, thin grey arms, bent antenna with a brass ball. He moves in short careful steps and thinks with his antenna. Umbrella in his right hand, brown parcel with white string under his left arm.
+MOSS, on the RIGHT of every two-shot facing left, 100% faithful to @image1 panels 5, 6 and 7. Thin wet dark grey cat, white chest and front paws, one notched ear, amber eyes. She trusts nobody and her ears say so.
+
+PLACE
+@image1 panel 8 is the only location. Wooden shelter with a mossy tin roof at left, blank round sign and lamp post at right, wet road in front, rice fields and dark hills behind. The lamp is the only warm light. It lies on the road as one long gold reflection.
+
+RULES
+One umbrella, open from the first frame to the last. One parcel, never opened, never dropped. The cat arrives once.
+
+SOUND
+Rain on cloth close to the ear, rain on tin further off, water running in a ditch. A small servo hum when Bolt moves. One short purr at the end. No music, no speech, no captions.
+
+01 (0.00-2.75 | wide, low, slow push from across the road) Rain crosses the lamplight. Bolt waits at the kerb, tiny under the navy umbrella. A gust leans on it. He tilts it forward with both small hands until its rim covers the brown parcel. His own back is now in the rain. Drops start to bounce off his red shoulders. His antenna gives one satisfied nod.
+
+02 (2.75-4.75 | close on the parcel, tilt down) One drop hangs from the umbrella rim just past the white string. It swells and falls. Follow it down past his flat grey foot into a puddle. The ring it makes spreads across the gold reflection and touches a white paw that was not there before.
+
+03 (4.75-7.00 | the cat, at her eye level) Climb from the paw to Moss sitting in the open rain, fur flat, water running off her whiskers. Match panel 6. Her notched ear turns first, then her amber eyes. She looks at the umbrella, not at him. She shivers once, from the shoulders to the tip of the tail, and pretends she did not.
+
+04 (7.00-9.75 | Bolt, close, three-quarter, match panel 2) His round eyes go to the cat. Down to the parcel. Back to the cat. The antenna sinks. A drop runs down the dark glass between his eyes. Hear the servo start. At the right edge of the frame the navy rim begins to slide away from us.
+
+05 (9.75-12.50 | wide side view of both, still camera) Bolt left, Moss right. The umbrella travels over the gap between them and stops above the cat. Rain closes over Bolt. He tucks the parcel against his chest and bends over it to keep it dry with his own body. Moss looks up at the cloth where the drops now land without reaching her. Her ears come up one at a time.
+
+06 (12.50-15.00 | slow push toward the two of them, ending low and close) Moss stands, takes four steps along the kerb and sits down against his leg, which brings all three of them, robot, cat and parcel, under the one umbrella. Its rim tips level by itself as his arm relaxes. Bolt goes stiff with surprise, the brass ball swinging above him. His eyes curve into two happy half-moons, exactly panel 4. She closes hers. One short purr under the rain. Far down the road two small headlights appear and grow as the picture cuts to black.
+
+NEGATIVE
+Keep the sheet, its numbers and panel edges off screen. No second umbrella, no people, no bus in full view, no readable signs, no collar on the cat, no 3D surfaces, no photographic fur, no held still drawings, no fades.

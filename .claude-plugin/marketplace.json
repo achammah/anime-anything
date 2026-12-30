@@ -1,0 +1,7 @@
+{
+  "name": "anime-anything",
+  "owner": { "name": "Assem Chammah", "url": "https://github.com/achammah" },
+  "plugins": [
+    { "name": "anime-anything", "source": "./", "description": "Turn photos and one sentence into an anime film." }
+  ]
+}

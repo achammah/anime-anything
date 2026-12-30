@@ -1,0 +1,21 @@
+Create ONE 16:9 anime character model sheet, 8 panels in two rows, thin black gutters, a small white number in a black square at the top left of each panel. No other text anywhere.
+
+STYLE. Hand-painted Japanese animated feature film. Soft dark-brown ink line of even weight, few and gentle shadows, watercolour and gouache backgrounds. Rainy blue-green evening, one warm yellow lamp. The same hand draws every panel. Original character designs.
+
+IDENTITY. BOLT is a small delivery robot, knee-high to an adult. Rounded tomato-red metal body like an old mailbox, chipped paint on the left shoulder, two round cream-white eyes with simple black pupils on a dark glass face, two thin grey jointed arms with three-finger hands, two short grey legs with flat round feet, one bent antenna with a small brass ball. He carries a brown paper parcel tied with white string.
+MOSS is a thin young stray cat. Dark grey short fur, white front paws, white chest, a notch in the right ear, large amber eyes, no collar.
+Do not swap features between them.
+
+PLACE. A tiny wooden bus stop beside a country road at dusk in the rain. One open-sided shelter with a mossy tin roof at the left, one bench, one lamp post with a warm yellow lamp at the right, wet road in front, rice fields and dark hills behind. The pole sign is blank. Empty of characters.
+
+PANELS
+1 BOLT, full body, standing, front view, holding the parcel against his chest, plain pale background.
+2 BOLT, head and shoulders, three-quarter view, curious.
+3 BOLT, exact profile facing right, one arm raised, holding a large open plain navy umbrella.
+4 BOLT, close-up of the dark glass face, eyes curved into happy half-moons. The expression of the ending.
+5 MOSS, full body, sitting, front view, fur wet and flat, plain pale background.
+6 MOSS, face, three-quarter view, wary.
+7 MOSS, exact profile facing left, looking up.
+8 The bus stop, wide, empty, in the rain. The largest panel.
+
+Row one, left to right: 1, 2, 3, 5, 6. Row two: 4, 7, 8.
