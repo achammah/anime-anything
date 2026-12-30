@@ -125,7 +125,7 @@ Any one of these is enough to start. The skill checks what you have and does the
 | `ATLASCLOUD_API_KEY` | The sheet and the film |
 | `FAL_KEY` | The film, from a single sheet |
 
-You also need Python 3.9. `ffmpeg` is needed to cut the finished film. Only the PDF storyboard needs one more package, `reportlab`.
+You also need Python 3.9. `ffmpeg` is needed to cut the finished film. Two extras are optional: `reportlab` for the PDF storyboard (with Python 3.10 or newer) and `numpy` for one example.
 
 **Cost of a 45-second film**, at the list prices of 30 December 2026: a draft is about $3 on fal and $3.90 on Atlas Cloud. The 1080p finish is about $11 on fal and $14.40 on Atlas Cloud. The script prints the price and waits for your yes.
 

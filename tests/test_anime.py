@@ -74,25 +74,31 @@ class Tools(unittest.TestCase):
             self.ok("chess_board", "--demo", "--out", t / "chess")
             self.ok("compare_revisions", "assets/action.txt", "assets/the-tell.txt")
             self.assertIn("39–45 s", self.ok("moment_board", "assets/third-wheel.json", "assets/third-wheel.txt"))
-            self.ok("signal_study", "--out", t / "demo/frames")
-            self.ok("direct", "assets/signal.json", "--media", t / "demo", "--no-pdf", "--out", t / "film")
             self.ok("direct", "assets/vertical-access.json", "--states", "assets/vertical-access-states.csv",
                     "--plan", "--no-pdf", "--out", t / "comedy")
             self.ok("direct", "assets/last-kite.json", "--plan", "--no-pdf", "--out", t / "kite")
+
+    @unittest.skipUnless(importlib.util.find_spec("numpy"), "the example diagrams need numpy")
+    def test_the_illustrated_example(self):
+        with tempfile.TemporaryDirectory() as t:
+            t = pathlib.Path(t)
+            self.ok("signal_study", "--out", t / "demo/frames")
+            pdf = [] if importlib.util.find_spec("reportlab") else ["--no-pdf"]
+            self.ok("direct", "assets/signal.json", "--media", t / "demo", *pdf, "--out", t / "film")
+            self.assertEqual((t / "film/storyboard.pdf").exists(), not pdf)
 
     def test_a_short_film(self):
         """The storyboard tools follow the film length, not 45 seconds."""
         film = json.loads((SKILL / "assets/signal.json").read_text(encoding="utf-8"))
         scene = film["scenes"][0]
-        scene["shots"] = scene["shots"][:2]
+        scene["shots"] = [{**shot, "frame": ""} for shot in scene["shots"][:2]]
         end = scene["shots"][-1]["end"]
         film.update(seconds=end, scenes=[scene])
-        film["proof"]["cards"] = [dict(film["proof"]["cards"][0], ref="01")]
+        film["proof"]["cards"] = [dict(film["proof"]["cards"][0], ref="01", frame="")]
         with tempfile.TemporaryDirectory() as t:
             t = pathlib.Path(t)
             (t / "film.json").write_text(json.dumps(film), encoding="utf-8")
-            self.ok("signal_study", "--out", t / "frames")
-            self.ok("direct", t / "film.json", "--media", t, "--no-pdf", "--out", t / "out")
+            self.ok("direct", t / "film.json", "--plan", "--no-pdf", "--out", t / "out")
             page = (t / "out/timing.html").read_text(encoding="utf-8")
             self.assertIn(f'data-seconds="{end:g}"', page)
             self.assertIn(f"{end:.2f} seconds", (t / "out/film.txt").read_text(encoding="utf-8"))

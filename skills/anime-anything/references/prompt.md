@@ -18,7 +18,7 @@ Kling 4.5 reads up to 52,000 characters. Two rendered examples used 14,300 and 2
 
 [The master template](../assets/master.txt) holds these blocks ready to fill in.
 
-Name the sheet `@image1` everywhere. The script rewrites it to the spelling the host wants.
+Name the sheet `@image1` everywhere. The script rewrites it to `@image_1` for Atlas Cloud and fal. A user who pastes by hand uses the name their page shows for the uploaded picture.
 
 ## The grammar of a shot
 
@@ -44,7 +44,7 @@ One shot holds **one new piece of information**. Two events need two shots, or a
 | Action in long takes | about 2 s | 7-8 | 20-25 |
 | Psychological, fast cutting | about 1 s | 12-15 | 40-45 |
 
-Vary inside the average. Three quick shots make the slow one land. Give frame-precise times (`31.75-32.125`) only where a cut must hit a sound.
+Vary inside the average. Three quick shots make the slow one land. Give frame-precise times (`31.75-32.125`) only where a cut must hit a sound. Every time falls on a frame: at 24 fps, use steps of 0.125 s or whole frames.
 
 A sheet used as the first frame eats about half a second. Start the first shot with movement that can lose its beginning.
 

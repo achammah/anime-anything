@@ -68,7 +68,7 @@ Do not ask about what has a good default: 16:9, 24 fps, real sounds, no music, n
 
 Show `assets/compact-board.md`, filled in: five to eight rows covering the whole length, each with the time, what changes, the picture in motion and how we reach the next one. This is a board of **moments that move**, not a grid of still poses. Ask for one useful reaction. Stop here unless the user delegated the choices.
 
-After the answer, expand it to every timed view.
+After the answer, expand it to every timed view. That full list is your working file and becomes the timed shots of the prompt. The user keeps the compact board.
 
 !! Read `references/storyboard.md` before you write the full shot list. !!
 !! Read `references/domain-logic.md` when a game, machine, fight or route decides the ending. Check it move by move. !!
@@ -83,8 +83,8 @@ Choose the kind of picture by the slot it goes into:
 
 | Slot | Make | How the film starts |
 |---|---|---|
-| Reference (`--sheet`, Atlas Cloud) | A numbered sheet of faces, bodies and one place | From the prompt |
-| First frame (`--opening`, Atlas Cloud or fal) | One full picture of the opening, people already in it | On that exact picture |
+| Reference (`--sheet`, Atlas Cloud, or the reference field of the user's own Kling page) | A numbered sheet of faces, bodies and one place | From the prompt |
+| First frame (`--opening`, Atlas Cloud or fal, or a start-image field) | One full picture of the opening, people already in it | On that exact picture |
 
 A sheet in a first-frame slot opens the film for about half a second. No sentence in the prompt prevents it. Trim it, or use an opening picture.
 
@@ -132,7 +132,7 @@ python3 SKILL_DIR/scripts/anime.py trim film.mp4 --start 0.68 --out final.mp4
 
 ## 9. Hand over
 
-One folder: the picture, its prompt, the film prompt, the storyboard updated to match, and the film if there is one. Say what to upload, what to paste, what you assumed and what it cost. Keep what you planned apart from what you saw in a render.
+One folder: the picture, its prompt, the film prompt, the storyboard updated to match, and the film if there is one. Say in the chat what to upload, what to paste, what you assumed and what it cost. Keep what you planned apart from what you saw in a render.
 
 ## Rules that hold every time
 
