@@ -14,7 +14,7 @@ A finished job holds:
 3. **One timed prompt.** It carries what happens and when.
 4. **The film**, if a video model is reachable.
 
-`SKILL_DIR` is the folder that holds this file. Commands inside `references/` are written to run from that folder. The worked examples last 45 seconds: scale their timings to the length asked for and pass `--seconds` to the tools.
+`SKILL_DIR` is the folder that holds this file. Commands shown inside the guides run from `SKILL_DIR`. The worked examples last 45 seconds: scale their timings to the length asked for and pass `--seconds` to the tools.
 
 ## 1. See what is reachable
 
@@ -29,7 +29,7 @@ python3 SKILL_DIR/scripts/anime.py doctor
 | An Atlas Cloud or fal key | Render with `anime.py video` |
 | Nothing | Storyboard, sheet prompt and film prompt, ready to paste |
 
-A missing key never stops the work. Never call a written brief an image.
+A missing key never stops the work. Say in your first reply what you can draw or render here. Never call a written brief an image.
 
 ## 2. Ask like a director
 
@@ -50,7 +50,7 @@ Do not ask about what has a good default: 16:9, 24 fps, real sounds, no music, n
 
 ## 3. Find the story
 
-- **Look for a better idea than the first one.** When the subject is a real sport, craft, game, place or job, research it before you settle: what looks like a win but loses, what a beginner misses, what cannot be undone. `references/story-research.md`
+- **Look for a better idea than the first one.** When the subject is a real sport, craft, game, place or job, research it before you settle on a story. A quick look before the first questions makes them better, the full research comes after the answers: what looks like a win but loses, what a beginner misses, what cannot be undone. `references/story-research.md`
 - **Invent two different films.** Change the choice, the cost or the discovery, not the lens. Keep the one with the surprise that makes sense afterwards. Say why in one sentence.
 - **Turn a named anime into traits.** Take how it withholds, cuts, frames, lights and draws. Invent the cast, the staging and the pictures. Keep titles, characters and signature moves out of every prompt. `references/styles.md` has 14 recipes.
 

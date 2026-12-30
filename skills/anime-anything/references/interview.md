@@ -35,7 +35,7 @@ Brief: “Two old bakers, one last shift. Something beautiful.”
 > 3. Do you see warm hand-painted animation in floury morning light, or stop motion with flour clinging to every fingerprint?
 > 4. Should we hear one last line between them, or just those two rhythms working against each other?
 >
-> I'd choose retirement, the late surprise, stop motion and no dialogue. You can say “use your picks” or change any part.
+> My picks: 1, retirement. 2, the late surprise. 3, stop motion. 4, no dialogue. You can say “use your picks” or change any part.
 
 Stop there for open work. Never manufacture the answers. In an asynchronous environment use its question channel and do independent preparation. Keep the two stages distinct. In an ordinary chat show the questions as the reply. A user who explicitly delegates everything can skip the exchange.
 
